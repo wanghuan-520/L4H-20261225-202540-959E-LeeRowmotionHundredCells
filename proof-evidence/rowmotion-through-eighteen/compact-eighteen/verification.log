@@ -1,0 +1,12 @@
+'AllDiagrams.exact_bucket_pairs_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict EmptyPairs OK
+checked EmptyPairs OK
+'AllDiagrams.Compact17.no_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict Compact17 OK
+checked Compact17 OK
+'AllDiagrams.Compact18.no_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict Compact18 OK
+checked Compact18 OK
+'AllDiagrams.Compact.no_collision_through_eighteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict ThroughEighteen OK
+checked ThroughEighteen OK
