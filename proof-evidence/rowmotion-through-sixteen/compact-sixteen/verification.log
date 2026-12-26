@@ -1,0 +1,12 @@
+'AllDiagrams.Compact15.no_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict Compact15 OK
+checked Compact15 OK
+'AllDiagrams.Compact16.no_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict Compact16 OK
+checked Compact16 OK
+'AllDiagrams.Compact.no_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict ThroughSixteen OK
+checked ThroughSixteen OK
+real 4297.84
+user 752.63
+sys 265.60
