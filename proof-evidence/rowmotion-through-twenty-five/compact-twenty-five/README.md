@@ -1,0 +1,22 @@
+# Lee orbit bags through twenty-five cells
+
+The theorem `AllDiagrams.Compact.no_collision_through_twenty_five` states that two Young diagrams with equal Lee orbit bags are equal or related by transpose whenever one has at most 25 cells. Equality of the bags forces equality of the areas. The exact theorem at area 25 extends the bounded result through area 24.
+
+The independent set-based and bit-set computations agree on all 1,958 area-25 diagrams. There are 985 distinct complete orbit bags and no collisions between diagrams unrelated by transpose. Retaining width at most height gives 1,046 row lists in 981 short-key buckets, including 916 singletons and 65 doubletons. Four same-key pairs remain after accounting for transposes. Each is distinguished by empty-antichain orbit length. The pairs of lengths are 28 and 61, 49 and 71, 75 and 89, and 60 and 56.
+
+Lean checks that the table covers all the required rows, that the bucket keys are unique, that every row has the given key and that the pairwise comparisons hold. The proof uses the checked numeric short key and empty-orbit routines. The original injectivity conjunct extends to 100 cells.
+
+## Reproduction
+
+Use Lean 4.35.0 at commit `eb6cafb7290e8bd5f2937522d8d804f58f02bafc` and Mathlib at commit `56a005855ea17e0b0958f73ec801ae140b0a1679`. Put `lean` and `leanchecker` on `PATH` and set `LEAN_PATH` to the built Mathlib workspace paths. The pinned Mathlib workspace prints the paths with `lake env printenv LEAN_PATH`.
+
+From an empty directory with `archive` set to the absolute source archive path, run the following.
+
+```sh
+unzip "$archive"
+cd compact-twenty-five
+shasum -a 256 -c source-closure.sha256
+bash check-portable.sh
+```
+
+The script builds the 52 local Lean source files at trust level zero with warnings treated as errors. It then runs the independent checker on the two new modules. The checked tables are included in Lean source.
