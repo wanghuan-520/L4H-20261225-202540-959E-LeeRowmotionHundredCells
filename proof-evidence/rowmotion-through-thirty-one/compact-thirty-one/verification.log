@@ -1,0 +1,425 @@
+building KernelMerge
+real 5.43
+user 2.37
+sys 3.02
+strict KernelMerge OK
+real 14.62
+user 2.86
+sys 11.68
+checked KernelMerge OK
+building Numeric31Chunk00
+real 13.89
+user 9.46
+sys 12.32
+strict Numeric31Chunk00 OK
+real 19.98
+user 8.11
+sys 11.77
+checked Numeric31Chunk00 OK
+building Numeric31Chunk01
+real 13.00
+user 9.39
+sys 12.54
+strict Numeric31Chunk01 OK
+real 19.98
+user 8.06
+sys 11.82
+checked Numeric31Chunk01 OK
+building Numeric31Chunk02
+real 12.96
+user 9.38
+sys 12.22
+strict Numeric31Chunk02 OK
+real 20.01
+user 8.15
+sys 11.76
+checked Numeric31Chunk02 OK
+building Numeric31Chunk03
+real 13.07
+user 9.49
+sys 12.07
+strict Numeric31Chunk03 OK
+real 20.02
+user 8.22
+sys 11.70
+checked Numeric31Chunk03 OK
+building Numeric31Chunk04
+real 12.66
+user 9.03
+sys 12.63
+strict Numeric31Chunk04 OK
+real 19.72
+user 7.78
+sys 11.84
+checked Numeric31Chunk04 OK
+building Numeric31Chunk05
+real 12.60
+user 9.02
+sys 12.33
+strict Numeric31Chunk05 OK
+real 19.88
+user 8.00
+sys 11.76
+checked Numeric31Chunk05 OK
+building Numeric31Chunk06
+real 13.15
+user 9.58
+sys 10.50
+strict Numeric31Chunk06 OK
+real 20.28
+user 8.23
+sys 11.91
+checked Numeric31Chunk06 OK
+building Numeric31Chunk07
+real 12.66
+user 9.25
+sys 9.91
+strict Numeric31Chunk07 OK
+real 20.17
+user 8.13
+sys 11.89
+checked Numeric31Chunk07 OK
+building Numeric31Chunk08
+real 12.97
+user 9.47
+sys 10.53
+strict Numeric31Chunk08 OK
+real 20.28
+user 8.19
+sys 11.95
+checked Numeric31Chunk08 OK
+building Numeric31Chunk09
+real 16.51
+user 12.81
+sys 11.00
+strict Numeric31Chunk09 OK
+real 23.50
+user 11.33
+sys 12.00
+checked Numeric31Chunk09 OK
+building Numeric31Chunk10
+real 13.49
+user 9.87
+sys 10.63
+strict Numeric31Chunk10 OK
+real 20.59
+user 8.49
+sys 11.95
+checked Numeric31Chunk10 OK
+building Numeric31Chunk11
+real 13.60
+user 10.02
+sys 10.66
+strict Numeric31Chunk11 OK
+real 20.90
+user 8.88
+sys 11.88
+checked Numeric31Chunk11 OK
+building Numeric31Chunk12
+real 13.00
+user 9.53
+sys 10.19
+strict Numeric31Chunk12 OK
+real 20.33
+user 8.25
+sys 11.94
+checked Numeric31Chunk12 OK
+building Numeric31Chunk13
+real 13.44
+user 9.88
+sys 10.47
+strict Numeric31Chunk13 OK
+real 20.56
+user 8.53
+sys 11.91
+checked Numeric31Chunk13 OK
+building Numeric31Chunk14
+real 13.44
+user 9.86
+sys 10.61
+strict Numeric31Chunk14 OK
+real 21.07
+user 8.86
+sys 12.05
+checked Numeric31Chunk14 OK
+building Numeric31Chunk15
+real 13.29
+user 9.78
+sys 10.55
+strict Numeric31Chunk15 OK
+real 20.82
+user 8.66
+sys 12.01
+checked Numeric31Chunk15 OK
+building Numeric31Chunk16
+real 13.28
+user 9.73
+sys 10.49
+strict Numeric31Chunk16 OK
+real 20.75
+user 8.50
+sys 12.09
+checked Numeric31Chunk16 OK
+building Numeric31Chunk17
+real 13.02
+user 9.52
+sys 10.38
+strict Numeric31Chunk17 OK
+real 23.20
+user 8.58
+sys 13.06
+checked Numeric31Chunk17 OK
+building Numeric31Chunk18
+real 13.36
+user 9.78
+sys 10.63
+strict Numeric31Chunk18 OK
+real 21.31
+user 8.69
+sys 12.00
+checked Numeric31Chunk18 OK
+building Numeric31Chunk19
+real 13.45
+user 9.90
+sys 10.71
+strict Numeric31Chunk19 OK
+real 20.87
+user 8.71
+sys 12.01
+checked Numeric31Chunk19 OK
+building Numeric31Chunk20
+real 13.87
+user 10.27
+sys 10.50
+strict Numeric31Chunk20 OK
+real 21.19
+user 9.08
+sys 11.95
+checked Numeric31Chunk20 OK
+building Numeric31Chunk21
+real 13.58
+user 10.09
+sys 9.88
+strict Numeric31Chunk21 OK
+real 20.93
+user 8.82
+sys 11.96
+checked Numeric31Chunk21 OK
+building Numeric31Chunk22
+real 13.61
+user 10.03
+sys 10.72
+strict Numeric31Chunk22 OK
+real 20.90
+user 8.73
+sys 12.03
+checked Numeric31Chunk22 OK
+building Numeric31Chunk23
+real 14.43
+user 10.64
+sys 12.40
+strict Numeric31Chunk23 OK
+real 21.15
+user 9.29
+sys 11.75
+checked Numeric31Chunk23 OK
+building Numeric31Chunk24
+real 13.90
+user 10.23
+sys 12.37
+strict Numeric31Chunk24 OK
+real 20.88
+user 9.03
+sys 11.75
+checked Numeric31Chunk24 OK
+building Numeric31Chunk25
+real 17.46
+user 13.64
+sys 12.09
+strict Numeric31Chunk25 OK
+real 24.15
+user 12.12
+sys 11.90
+checked Numeric31Chunk25 OK
+building Numeric31Chunk26
+real 12.50
+user 9.02
+sys 9.36
+strict Numeric31Chunk26 OK
+real 20.14
+user 8.22
+sys 11.81
+checked Numeric31Chunk26 OK
+building Coverage31Table
+real 5.35
+user 2.21
+sys 3.11
+strict Coverage31Table OK
+real 14.68
+user 2.87
+sys 11.73
+checked Coverage31Table OK
+building Coverage31Width01
+real 18.79
+user 14.71
+sys 3.95
+strict Coverage31Width01 OK
+real 27.49
+user 15.00
+sys 12.18
+checked Coverage31Width01 OK
+building Coverage31Width02
+real 18.82
+user 14.68
+sys 3.86
+strict Coverage31Width02 OK
+real 28.98
+user 15.16
+sys 12.32
+checked Coverage31Width02 OK
+building Coverage31Width03
+real 19.14
+user 15.10
+sys 3.89
+strict Coverage31Width03 OK
+real 28.04
+user 15.74
+sys 12.05
+checked Coverage31Width03 OK
+building Coverage31Width04
+real 21.58
+user 16.83
+sys 4.43
+strict Coverage31Width04 OK
+real 30.06
+user 17.16
+sys 12.41
+checked Coverage31Width04 OK
+building Coverage31Width05
+real 24.85
+user 18.63
+sys 5.15
+strict Coverage31Width05 OK
+real 39.32
+user 19.58
+sys 15.08
+checked Coverage31Width05 OK
+building Coverage31Width06
+real 29.40
+user 21.45
+sys 5.71
+strict Coverage31Width06 OK
+real 52.51
+user 22.40
+sys 16.40
+checked Coverage31Width06 OK
+building Coverage31Width07
+real 30.68
+user 21.96
+sys 5.78
+strict Coverage31Width07 OK
+real 59.21
+user 22.85
+sys 17.29
+checked Coverage31Width07 OK
+building Coverage31Width08
+real 29.32
+user 20.99
+sys 5.47
+strict Coverage31Width08 OK
+real 58.18
+user 22.09
+sys 17.65
+checked Coverage31Width08 OK
+building Coverage31Width09
+real 25.92
+user 18.14
+sys 5.19
+strict Coverage31Width09 OK
+real 39.56
+user 18.76
+sys 15.02
+checked Coverage31Width09 OK
+building Coverage31Width10
+real 23.81
+user 17.04
+sys 4.63
+strict Coverage31Width10 OK
+real 30.29
+user 17.05
+sys 12.73
+checked Coverage31Width10 OK
+building Coverage31Width11
+real 21.00
+user 15.46
+sys 4.13
+strict Coverage31Width11 OK
+real 28.23
+user 15.90
+sys 12.14
+checked Coverage31Width11 OK
+building Coverage31Width12
+real 18.78
+user 14.70
+sys 3.87
+strict Coverage31Width12 OK
+real 27.85
+user 15.36
+sys 12.18
+checked Coverage31Width12 OK
+building Coverage31Width13
+real 18.44
+user 14.58
+sys 3.68
+strict Coverage31Width13 OK
+real 27.67
+user 15.22
+sys 12.18
+checked Coverage31Width13 OK
+building Coverage31Width14
+real 18.35
+user 14.40
+sys 3.82
+strict Coverage31Width14 OK
+real 27.72
+user 15.19
+sys 12.27
+checked Coverage31Width14 OK
+building Coverage31Width15
+real 18.04
+user 14.41
+sys 3.50
+strict Coverage31Width15 OK
+real 27.39
+user 15.10
+sys 12.16
+checked Coverage31Width15 OK
+building Coverage31Width16
+real 17.87
+user 14.35
+sys 3.44
+strict Coverage31Width16 OK
+real 27.88
+user 15.16
+sys 12.52
+checked Coverage31Width16 OK
+building NumericCompact31HeadCoverage
+'AllDiagrams.NumericCompact31.no_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 19.27
+user 15.60
+sys 3.51
+strict NumericCompact31HeadCoverage OK
+real 28.48
+user 16.14
+sys 12.18
+checked NumericCompact31HeadCoverage OK
+building NumericThroughThirtyOneHead
+'AllDiagrams.Compact.no_collision_through_thirty_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 5.76
+user 2.20
+sys 3.10
+strict NumericThroughThirtyOneHead OK
+real 14.72
+user 2.94
+sys 11.69
+checked NumericThroughThirtyOneHead OK
