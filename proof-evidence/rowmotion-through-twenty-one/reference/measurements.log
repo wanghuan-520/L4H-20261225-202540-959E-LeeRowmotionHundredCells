@@ -1,0 +1,7 @@
+area 21 all 792 narrow 426 buckets 399 sizes {1: 373, 2: 25, 3: 1} same key nontranspose 2
+length 2
+(377, 102, 158) (5, 4, 4, 3, 2, 2, 1) (6, 5, 3, 3, 3, 1) empty length 30 empty histograms [(0, 1), (1, 2), (2, 8), (3, 10), (4, 6), (5, 3)] [(0, 1), (1, 4), (2, 7), (3, 8), (4, 6), (5, 4)] same full bags False
+(377, 102, 158) (5, 4, 4, 3, 2, 2, 1) (6, 5, 5, 2, 2, 1) empty length 30 empty histograms [(0, 1), (1, 2), (2, 8), (3, 10), (4, 6), (5, 3)] [(0, 1), (1, 4), (2, 7), (3, 8), (4, 6), (5, 4)] same full bags False
+singletons 0
+pairs 0
+triples 0

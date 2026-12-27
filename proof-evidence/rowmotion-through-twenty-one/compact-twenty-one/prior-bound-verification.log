@@ -1,0 +1,59 @@
+strict ../Target.lean OK
+strict ../Orbit.lean OK
+strict ../Reach.lean OK
+strict ../Partition.lean OK
+strict ../Period.lean OK
+'RowMotion.area_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict ../Area.lean OK
+'AllDiagrams.mem_diagrams' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict ../all-diagrams/BoundedRows.lean OK
+[[0, 1, 2], [1, 1]]
+[[0, 1, 1, 2], [1, 1]]
+strict ../Signature.lean OK
+strict ../all-diagrams/FastScore.lean OK
+'AllDiagrams.no_collision_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict ../all-diagrams/SmallCompare.lean OK
+strict ../all-diagrams/Histogram.lean OK
+strict ../all-diagrams/LinearOrbit.lean OK
+strict ../all-diagrams/PartitionOrbit.lean OK
+strict ../fast-antichains/FastAnti.lean OK
+strict ../fast-antichains/FastSignature.lean OK
+strict ../fast-antichains/Rows.lean OK
+strict ../fast-antichains/FastKernelScore.lean OK
+strict ../all-diagrams/FusedFast.lean OK
+strict ../all-diagrams/BucketCheck.lean OK
+strict ../all-diagrams/BucketGen.lean OK
+strict ../all-diagrams/EmptyOrbit.lean OK
+strict ../transpose/TransposeNext.lean OK
+strict ../transpose/TransposeBag.lean OK
+'AllDiagrams.exact_bucket_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict ../compact-sixteen/CompactRows.lean OK
+'AllDiagrams.Compact15.no_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict ../compact-sixteen/Compact15.lean OK
+'AllDiagrams.Compact16.no_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict ../compact-sixteen/Compact16.lean OK
+strict ../all-diagrams/AugmentedBuckets.lean OK
+'AllDiagrams.Augmented14.no_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict ../all-diagrams/Augmented14.lean OK
+'AllDiagrams.Compact.no_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict ../compact-sixteen/ThroughSixteen.lean OK
+'AllDiagrams.exact_bucket_pairs_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict ../compact-eighteen/EmptyPairs.lean OK
+'AllDiagrams.Compact17.no_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict ../compact-eighteen/Compact17.lean OK
+'AllDiagrams.Compact18.no_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict ../compact-eighteen/Compact18.lean OK
+'AllDiagrams.Compact.no_collision_through_eighteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict ../compact-eighteen/ThroughEighteen.lean OK
+'AllDiagrams.numericShortKey_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict FastKey.lean OK
+'AllDiagrams.numericEmptyOrbit_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict FastOrbit.lean OK
+'AllDiagrams.NumericCompact19.no_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict NumericCompact19.lean OK
+'AllDiagrams.Compact.no_collision_through_nineteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict ThroughNineteen.lean OK
+checked FastKey OK
+checked FastOrbit OK
+checked NumericCompact19 OK
+checked ThroughNineteen OK
