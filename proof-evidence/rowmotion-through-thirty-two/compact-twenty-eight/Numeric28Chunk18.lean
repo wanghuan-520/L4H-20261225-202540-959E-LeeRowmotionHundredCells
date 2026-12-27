@@ -1,0 +1,472 @@
+import PeriodPrefix
+
+namespace AllDiagrams.NumericCompact28
+
+set_option maxRecDepth 10000
+set_option maxHeartbeats 5000000
+
+def b1152 : Bucket := ([1148, 214, 545], [[9, 3, 3, 3, 3, 2, 1, 1, 1, 1, 1]])
+
+private theorem hs1152 : b1152.2.all (fun w => decide (numericShortKey w = b1152.1)) = true := by decide +kernel
+
+private theorem pass1152 : (mixedCheck b1152 || distinguishes numericPairs b1152) = true := by
+  rw [show mixedCheck b1152 = true from (numericMixedCheck_eq b1152).symm.trans (by decide +kernel : numericMixedCheck b1152 = true), Bool.true_or]
+
+def b1153 : Bucket := ([1149, 191, 453], [[7, 4, 4, 4, 4, 2, 2, 1]])
+
+private theorem hs1153 : b1153.2.all (fun w => decide (numericShortKey w = b1153.1)) = true := by decide +kernel
+
+private theorem pass1153 : (mixedCheck b1153 || distinguishes numericPairs b1153) = true := by
+  rw [show mixedCheck b1153 = true from (numericMixedCheck_eq b1153).symm.trans (by decide +kernel : numericMixedCheck b1153 = true), Bool.true_or]
+
+def b1154 : Bucket := ([1150, 198, 473], [[7, 6, 6, 4, 1, 1, 1, 1, 1]])
+
+private theorem hs1154 : b1154.2.all (fun w => decide (numericShortKey w = b1154.1)) = true := by decide +kernel
+
+private theorem pass1154 : (mixedCheck b1154 || distinguishes numericPairs b1154) = true := by
+  rw [show mixedCheck b1154 = true from (numericMixedCheck_eq b1154).symm.trans (by decide +kernel : numericMixedCheck b1154 = true), Bool.true_or]
+
+def b1155 : Bucket := ([1151, 193, 456], [[6, 4, 4, 4, 4, 2, 1, 1, 1, 1]])
+
+private theorem hs1155 : b1155.2.all (fun w => decide (numericShortKey w = b1155.1)) = true := by decide +kernel
+
+private theorem pass1155 : (mixedCheck b1155 || distinguishes numericPairs b1155) = true := by
+  rw [show mixedCheck b1155 = true from (numericMixedCheck_eq b1155).symm.trans (by decide +kernel : numericMixedCheck b1155 = true), Bool.true_or]
+
+def b1156 : Bucket := ([1151, 200, 478], [[7, 7, 6, 3, 1, 1, 1, 1, 1]])
+
+private theorem hs1156 : b1156.2.all (fun w => decide (numericShortKey w = b1156.1)) = true := by decide +kernel
+
+private theorem pass1156 : (mixedCheck b1156 || distinguishes numericPairs b1156) = true := by
+  rw [show mixedCheck b1156 = true from (numericMixedCheck_eq b1156).symm.trans (by decide +kernel : numericMixedCheck b1156 = true), Bool.true_or]
+
+def b1157 : Bucket := ([1151, 204, 482], [[5, 5, 4, 3, 2, 2, 1, 1, 1, 1, 1, 1, 1]])
+
+private theorem hs1157 : b1157.2.all (fun w => decide (numericShortKey w = b1157.1)) = true := by decide +kernel
+
+private theorem pass1157 : (mixedCheck b1157 || distinguishes numericPairs b1157) = true := by
+  rw [show mixedCheck b1157 = true from (numericMixedCheck_eq b1157).symm.trans (by decide +kernel : numericMixedCheck b1157 = true), Bool.true_or]
+
+def b1158 : Bucket := ([1152, 220, 551], [[11, 3, 3, 2, 2, 2, 1, 1, 1, 1, 1], [11, 6, 3, 1, 1, 1, 1, 1, 1, 1, 1]])
+
+private theorem hs1158 : b1158.2.all (fun w => decide (numericShortKey w = b1158.1)) = true := by decide +kernel
+
+private theorem pass1158 : (mixedCheck b1158 || distinguishes numericPairs b1158) = true := by
+  rw [show mixedCheck b1158 = true from (numericMixedCheck_eq b1158).symm.trans (by decide +kernel : numericMixedCheck b1158 = true), Bool.true_or]
+
+def b1159 : Bucket := ([1153, 193, 458], [[7, 4, 4, 3, 3, 3, 2, 2]])
+
+private theorem hs1159 : b1159.2.all (fun w => decide (numericShortKey w = b1159.1)) = true := by decide +kernel
+
+private theorem pass1159 : (mixedCheck b1159 || distinguishes numericPairs b1159) = true := by
+  rw [show mixedCheck b1159 = true from (numericMixedCheck_eq b1159).symm.trans (by decide +kernel : numericMixedCheck b1159 = true), Bool.true_or]
+
+def b1160 : Bucket := ([1153, 196, 449], [[6, 6, 5, 3, 2, 2, 2, 2]])
+
+private theorem hs1160 : b1160.2.all (fun w => decide (numericShortKey w = b1160.1)) = true := by decide +kernel
+
+private theorem pass1160 : (mixedCheck b1160 || distinguishes numericPairs b1160) = true := by
+  rw [show mixedCheck b1160 = true from (numericMixedCheck_eq b1160).symm.trans (by decide +kernel : numericMixedCheck b1160 = true), Bool.true_or]
+
+def b1161 : Bucket := ([1153, 221, 546], [[11, 5, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1]])
+
+private theorem hs1161 : b1161.2.all (fun w => decide (numericShortKey w = b1161.1)) = true := by decide +kernel
+
+private theorem pass1161 : (mixedCheck b1161 || distinguishes numericPairs b1161) = true := by
+  rw [show mixedCheck b1161 = true from (numericMixedCheck_eq b1161).symm.trans (by decide +kernel : numericMixedCheck b1161 = true), Bool.true_or]
+
+def b1162 : Bucket := ([1154, 215, 544], [[9, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1, 1]])
+
+private theorem hs1162 : b1162.2.all (fun w => decide (numericShortKey w = b1162.1)) = true := by decide +kernel
+
+private theorem pass1162 : (mixedCheck b1162 || distinguishes numericPairs b1162) = true := by
+  rw [show mixedCheck b1162 = true from (numericMixedCheck_eq b1162).symm.trans (by decide +kernel : numericMixedCheck b1162 = true), Bool.true_or]
+
+def b1163 : Bucket := ([1155, 195, 460], [[5, 5, 4, 3, 3, 2, 2, 2, 1, 1], [5, 5, 4, 4, 3, 2, 2, 1, 1, 1]])
+
+private theorem hs1163 : b1163.2.all (fun w => decide (numericShortKey w = b1163.1)) = true := by decide +kernel
+
+private theorem pass1163 : (mixedCheck b1163 || distinguishes numericPairs b1163) = true := by
+  have pass : numericMixedCheck b1163 = true :=
+    numericMixedCheck_of_doubleton (a := [5, 5, 4, 3, 3, 2, 2, 2, 1, 1]) (b := [5, 5, 4, 4, 3, 2, 2, 1, 1, 1]) rfl
+      (numericEmptyRows_ne_of_return [5, 5, 4, 3, 3, 2, 2, 2, 1, 1] [5, 5, 4, 4, 3, 2, 2, 1, 1, 1] 79 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel))
+  rw [← numericMixedCheck_eq b1163, pass, Bool.true_or]
+
+def b1164 : Bucket := ([1155, 211, 506], [[7, 5, 3, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]])
+
+private theorem hs1164 : b1164.2.all (fun w => decide (numericShortKey w = b1164.1)) = true := by decide +kernel
+
+private theorem pass1164 : (mixedCheck b1164 || distinguishes numericPairs b1164) = true := by
+  rw [show mixedCheck b1164 = true from (numericMixedCheck_eq b1164).symm.trans (by decide +kernel : numericMixedCheck b1164 = true), Bool.true_or]
+
+def b1165 : Bucket := ([1155, 216, 532], [[8, 6, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1]])
+
+private theorem hs1165 : b1165.2.all (fun w => decide (numericShortKey w = b1165.1)) = true := by decide +kernel
+
+private theorem pass1165 : (mixedCheck b1165 || distinguishes numericPairs b1165) = true := by
+  rw [show mixedCheck b1165 = true from (numericMixedCheck_eq b1165).symm.trans (by decide +kernel : numericMixedCheck b1165 = true), Bool.true_or]
+
+def b1166 : Bucket := ([1156, 208, 491], [[6, 6, 5, 2, 2, 1, 1, 1, 1, 1, 1, 1]])
+
+private theorem hs1166 : b1166.2.all (fun w => decide (numericShortKey w = b1166.1)) = true := by decide +kernel
+
+private theorem pass1166 : (mixedCheck b1166 || distinguishes numericPairs b1166) = true := by
+  rw [show mixedCheck b1166 = true from (numericMixedCheck_eq b1166).symm.trans (by decide +kernel : numericMixedCheck b1166 = true), Bool.true_or]
+
+def b1167 : Bucket := ([1156, 217, 546], [[10, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1]])
+
+private theorem hs1167 : b1167.2.all (fun w => decide (numericShortKey w = b1167.1)) = true := by decide +kernel
+
+private theorem pass1167 : (mixedCheck b1167 || distinguishes numericPairs b1167) = true := by
+  rw [show mixedCheck b1167 = true from (numericMixedCheck_eq b1167).symm.trans (by decide +kernel : numericMixedCheck b1167 = true), Bool.true_or]
+
+def b1168 : Bucket := ([1157, 198, 468], [[5, 4, 4, 3, 3, 2, 2, 1, 1, 1, 1, 1]])
+
+private theorem hs1168 : b1168.2.all (fun w => decide (numericShortKey w = b1168.1)) = true := by decide +kernel
+
+private theorem pass1168 : (mixedCheck b1168 || distinguishes numericPairs b1168) = true := by
+  rw [show mixedCheck b1168 = true from (numericMixedCheck_eq b1168).symm.trans (by decide +kernel : numericMixedCheck b1168 = true), Bool.true_or]
+
+def b1169 : Bucket := ([1158, 219, 553], [[10, 3, 3, 2, 2, 2, 1, 1, 1, 1, 1, 1]])
+
+private theorem hs1169 : b1169.2.all (fun w => decide (numericShortKey w = b1169.1)) = true := by decide +kernel
+
+private theorem pass1169 : (mixedCheck b1169 || distinguishes numericPairs b1169) = true := by
+  rw [show mixedCheck b1169 = true from (numericMixedCheck_eq b1169).symm.trans (by decide +kernel : numericMixedCheck b1169 = true), Bool.true_or]
+
+def b1170 : Bucket := ([1159, 221, 549], [[11, 4, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1]])
+
+private theorem hs1170 : b1170.2.all (fun w => decide (numericShortKey w = b1170.1)) = true := by decide +kernel
+
+private theorem pass1170 : (mixedCheck b1170 || distinguishes numericPairs b1170) = true := by
+  rw [show mixedCheck b1170 = true from (numericMixedCheck_eq b1170).symm.trans (by decide +kernel : numericMixedCheck b1170 = true), Bool.true_or]
+
+def b1171 : Bucket := ([1162, 187, 431], [[6, 5, 5, 5, 3, 2, 1, 1]])
+
+private theorem hs1171 : b1171.2.all (fun w => decide (numericShortKey w = b1171.1)) = true := by decide +kernel
+
+private theorem pass1171 : (mixedCheck b1171 || distinguishes numericPairs b1171) = true := by
+  rw [show mixedCheck b1171 = true from (numericMixedCheck_eq b1171).symm.trans (by decide +kernel : numericMixedCheck b1171 = true), Bool.true_or]
+
+def b1172 : Bucket := ([1163, 193, 459], [[6, 4, 3, 3, 3, 2, 2, 2, 2, 1]])
+
+private theorem hs1172 : b1172.2.all (fun w => decide (numericShortKey w = b1172.1)) = true := by decide +kernel
+
+private theorem pass1172 : (mixedCheck b1172 || distinguishes numericPairs b1172) = true := by
+  rw [show mixedCheck b1172 = true from (numericMixedCheck_eq b1172).symm.trans (by decide +kernel : numericMixedCheck b1172 = true), Bool.true_or]
+
+def b1173 : Bucket := ([1163, 205, 490], [[6, 4, 4, 3, 3, 1, 1, 1, 1, 1, 1, 1, 1]])
+
+private theorem hs1173 : b1173.2.all (fun w => decide (numericShortKey w = b1173.1)) = true := by decide +kernel
+
+private theorem pass1173 : (mixedCheck b1173 || distinguishes numericPairs b1173) = true := by
+  rw [show mixedCheck b1173 = true from (numericMixedCheck_eq b1173).symm.trans (by decide +kernel : numericMixedCheck b1173 = true), Bool.true_or]
+
+def b1174 : Bucket := ([1163, 208, 503], [[6, 6, 3, 3, 3, 1, 1, 1, 1, 1, 1, 1]])
+
+private theorem hs1174 : b1174.2.all (fun w => decide (numericShortKey w = b1174.1)) = true := by decide +kernel
+
+private theorem pass1174 : (mixedCheck b1174 || distinguishes numericPairs b1174) = true := by
+  rw [show mixedCheck b1174 = true from (numericMixedCheck_eq b1174).symm.trans (by decide +kernel : numericMixedCheck b1174 = true), Bool.true_or]
+
+def b1175 : Bucket := ([1164, 193, 447], [[6, 6, 6, 3, 3, 2, 1, 1]])
+
+private theorem hs1175 : b1175.2.all (fun w => decide (numericShortKey w = b1175.1)) = true := by decide +kernel
+
+private theorem pass1175 : (mixedCheck b1175 || distinguishes numericPairs b1175) = true := by
+  rw [show mixedCheck b1175 = true from (numericMixedCheck_eq b1175).symm.trans (by decide +kernel : numericMixedCheck b1175 = true), Bool.true_or]
+
+def b1176 : Bucket := ([1164, 218, 542], [[10, 7, 2, 2, 1, 1, 1, 1, 1, 1, 1]])
+
+private theorem hs1176 : b1176.2.all (fun w => decide (numericShortKey w = b1176.1)) = true := by decide +kernel
+
+private theorem pass1176 : (mixedCheck b1176 || distinguishes numericPairs b1176) = true := by
+  rw [show mixedCheck b1176 = true from (numericMixedCheck_eq b1176).symm.trans (by decide +kernel : numericMixedCheck b1176 = true), Bool.true_or]
+
+def b1177 : Bucket := ([1165, 206, 496], [[6, 4, 4, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1]])
+
+private theorem hs1177 : b1177.2.all (fun w => decide (numericShortKey w = b1177.1)) = true := by decide +kernel
+
+private theorem pass1177 : (mixedCheck b1177 || distinguishes numericPairs b1177) = true := by
+  rw [show mixedCheck b1177 = true from (numericMixedCheck_eq b1177).symm.trans (by decide +kernel : numericMixedCheck b1177 = true), Bool.true_or]
+
+def b1178 : Bucket := ([1166, 195, 462], [[6, 5, 4, 4, 4, 1, 1, 1, 1, 1]])
+
+private theorem hs1178 : b1178.2.all (fun w => decide (numericShortKey w = b1178.1)) = true := by decide +kernel
+
+private theorem pass1178 : (mixedCheck b1178 || distinguishes numericPairs b1178) = true := by
+  rw [show mixedCheck b1178 = true from (numericMixedCheck_eq b1178).symm.trans (by decide +kernel : numericMixedCheck b1178 = true), Bool.true_or]
+
+def b1179 : Bucket := ([1167, 198, 468], [[6, 5, 4, 2, 2, 2, 2, 2, 2, 1]])
+
+private theorem hs1179 : b1179.2.all (fun w => decide (numericShortKey w = b1179.1)) = true := by decide +kernel
+
+private theorem pass1179 : (mixedCheck b1179 || distinguishes numericPairs b1179) = true := by
+  rw [show mixedCheck b1179 = true from (numericMixedCheck_eq b1179).symm.trans (by decide +kernel : numericMixedCheck b1179 = true), Bool.true_or]
+
+def b1180 : Bucket := ([1167, 199, 475], [[5, 5, 4, 3, 2, 2, 2, 2, 1, 1, 1]])
+
+private theorem hs1180 : b1180.2.all (fun w => decide (numericShortKey w = b1180.1)) = true := by decide +kernel
+
+private theorem pass1180 : (mixedCheck b1180 || distinguishes numericPairs b1180) = true := by
+  rw [show mixedCheck b1180 = true from (numericMixedCheck_eq b1180).symm.trans (by decide +kernel : numericMixedCheck b1180 = true), Bool.true_or]
+
+def b1181 : Bucket := ([1167, 211, 531], [[8, 5, 2, 2, 2, 2, 2, 2, 1, 1, 1]])
+
+private theorem hs1181 : b1181.2.all (fun w => decide (numericShortKey w = b1181.1)) = true := by decide +kernel
+
+private theorem pass1181 : (mixedCheck b1181 || distinguishes numericPairs b1181) = true := by
+  rw [show mixedCheck b1181 = true from (numericMixedCheck_eq b1181).symm.trans (by decide +kernel : numericMixedCheck b1181 = true), Bool.true_or]
+
+def b1182 : Bucket := ([1168, 202, 482], [[5, 5, 4, 3, 3, 2, 1, 1, 1, 1, 1, 1]])
+
+private theorem hs1182 : b1182.2.all (fun w => decide (numericShortKey w = b1182.1)) = true := by decide +kernel
+
+private theorem pass1182 : (mixedCheck b1182 || distinguishes numericPairs b1182) = true := by
+  rw [show mixedCheck b1182 = true from (numericMixedCheck_eq b1182).symm.trans (by decide +kernel : numericMixedCheck b1182 = true), Bool.true_or]
+
+def b1183 : Bucket := ([1168, 217, 548], [[9, 4, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1]])
+
+private theorem hs1183 : b1183.2.all (fun w => decide (numericShortKey w = b1183.1)) = true := by decide +kernel
+
+private theorem pass1183 : (mixedCheck b1183 || distinguishes numericPairs b1183) = true := by
+  rw [show mixedCheck b1183 = true from (numericMixedCheck_eq b1183).symm.trans (by decide +kernel : numericMixedCheck b1183 = true), Bool.true_or]
+
+def b1184 : Bucket := ([1169, 190, 441], [[6, 5, 4, 3, 3, 3, 2, 2]])
+
+private theorem hs1184 : b1184.2.all (fun w => decide (numericShortKey w = b1184.1)) = true := by decide +kernel
+
+private theorem pass1184 : (mixedCheck b1184 || distinguishes numericPairs b1184) = true := by
+  rw [show mixedCheck b1184 = true from (numericMixedCheck_eq b1184).symm.trans (by decide +kernel : numericMixedCheck b1184 = true), Bool.true_or]
+
+def b1185 : Bucket := ([1169, 200, 490], [[8, 5, 5, 5, 1, 1, 1, 1, 1]])
+
+private theorem hs1185 : b1185.2.all (fun w => decide (numericShortKey w = b1185.1)) = true := by decide +kernel
+
+private theorem pass1185 : (mixedCheck b1185 || distinguishes numericPairs b1185) = true := by
+  rw [show mixedCheck b1185 = true from (numericMixedCheck_eq b1185).symm.trans (by decide +kernel : numericMixedCheck b1185 = true), Bool.true_or]
+
+def b1186 : Bucket := ([1169, 203, 490], [[8, 4, 4, 2, 2, 2, 2, 2, 2]])
+
+private theorem hs1186 : b1186.2.all (fun w => decide (numericShortKey w = b1186.1)) = true := by decide +kernel
+
+private theorem pass1186 : (mixedCheck b1186 || distinguishes numericPairs b1186) = true := by
+  rw [show mixedCheck b1186 = true from (numericMixedCheck_eq b1186).symm.trans (by decide +kernel : numericMixedCheck b1186 = true), Bool.true_or]
+
+def b1187 : Bucket := ([1169, 215, 535], [[8, 7, 2, 2, 2, 2, 1, 1, 1, 1, 1]])
+
+private theorem hs1187 : b1187.2.all (fun w => decide (numericShortKey w = b1187.1)) = true := by decide +kernel
+
+private theorem pass1187 : (mixedCheck b1187 || distinguishes numericPairs b1187) = true := by
+  rw [show mixedCheck b1187 = true from (numericMixedCheck_eq b1187).symm.trans (by decide +kernel : numericMixedCheck b1187 = true), Bool.true_or]
+
+def b1188 : Bucket := ([1170, 197, 470], [[6, 6, 3, 3, 3, 3, 2, 1, 1]])
+
+private theorem hs1188 : b1188.2.all (fun w => decide (numericShortKey w = b1188.1)) = true := by decide +kernel
+
+private theorem pass1188 : (mixedCheck b1188 || distinguishes numericPairs b1188) = true := by
+  rw [show mixedCheck b1188 = true from (numericMixedCheck_eq b1188).symm.trans (by decide +kernel : numericMixedCheck b1188 = true), Bool.true_or]
+
+def b1189 : Bucket := ([1170, 202, 469], [[7, 7, 4, 2, 2, 2, 2, 2]])
+
+private theorem hs1189 : b1189.2.all (fun w => decide (numericShortKey w = b1189.1)) = true := by decide +kernel
+
+private theorem pass1189 : (mixedCheck b1189 || distinguishes numericPairs b1189) = true := by
+  rw [show mixedCheck b1189 = true from (numericMixedCheck_eq b1189).symm.trans (by decide +kernel : numericMixedCheck b1189 = true), Bool.true_or]
+
+def b1190 : Bucket := ([1171, 189, 442], [[7, 5, 4, 4, 4, 2, 2], [7, 7, 5, 5, 2, 1, 1]])
+
+private theorem hs1190 : b1190.2.all (fun w => decide (numericShortKey w = b1190.1)) = true := by decide +kernel
+
+private theorem pass1190 : (mixedCheck b1190 || distinguishes numericPairs b1190) = true := by
+  rw [show mixedCheck b1190 = true from (numericMixedCheck_eq b1190).symm.trans (by decide +kernel : numericMixedCheck b1190 = true), Bool.true_or]
+
+def b1191 : Bucket := ([1171, 213, 529], [[9, 7, 2, 2, 2, 2, 2, 1, 1]])
+
+private theorem hs1191 : b1191.2.all (fun w => decide (numericShortKey w = b1191.1)) = true := by decide +kernel
+
+private theorem pass1191 : (mixedCheck b1191 || distinguishes numericPairs b1191) = true := by
+  rw [show mixedCheck b1191 = true from (numericMixedCheck_eq b1191).symm.trans (by decide +kernel : numericMixedCheck b1191 = true), Bool.true_or]
+
+def b1192 : Bucket := ([1171, 220, 548], [[10, 6, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1]])
+
+private theorem hs1192 : b1192.2.all (fun w => decide (numericShortKey w = b1192.1)) = true := by decide +kernel
+
+private theorem pass1192 : (mixedCheck b1192 || distinguishes numericPairs b1192) = true := by
+  rw [show mixedCheck b1192 = true from (numericMixedCheck_eq b1192).symm.trans (by decide +kernel : numericMixedCheck b1192 = true), Bool.true_or]
+
+def b1193 : Bucket := ([1172, 190, 446], [[6, 6, 4, 4, 4, 2, 1, 1]])
+
+private theorem hs1193 : b1193.2.all (fun w => decide (numericShortKey w = b1193.1)) = true := by decide +kernel
+
+private theorem pass1193 : (mixedCheck b1193 || distinguishes numericPairs b1193) = true := by
+  rw [show mixedCheck b1193 = true from (numericMixedCheck_eq b1193).symm.trans (by decide +kernel : numericMixedCheck b1193 = true), Bool.true_or]
+
+def b1194 : Bucket := ([1172, 209, 498], [[7, 7, 5, 2, 1, 1, 1, 1, 1, 1, 1]])
+
+private theorem hs1194 : b1194.2.all (fun w => decide (numericShortKey w = b1194.1)) = true := by decide +kernel
+
+private theorem pass1194 : (mixedCheck b1194 || distinguishes numericPairs b1194) = true := by
+  rw [show mixedCheck b1194 = true from (numericMixedCheck_eq b1194).symm.trans (by decide +kernel : numericMixedCheck b1194 = true), Bool.true_or]
+
+def b1195 : Bucket := ([1172, 219, 556], [[10, 6, 4, 1, 1, 1, 1, 1, 1, 1, 1]])
+
+private theorem hs1195 : b1195.2.all (fun w => decide (numericShortKey w = b1195.1)) = true := by decide +kernel
+
+private theorem pass1195 : (mixedCheck b1195 || distinguishes numericPairs b1195) = true := by
+  rw [show mixedCheck b1195 = true from (numericMixedCheck_eq b1195).symm.trans (by decide +kernel : numericMixedCheck b1195 = true), Bool.true_or]
+
+def b1196 : Bucket := ([1173, 187, 435], [[6, 5, 5, 4, 4, 2, 1, 1]])
+
+private theorem hs1196 : b1196.2.all (fun w => decide (numericShortKey w = b1196.1)) = true := by decide +kernel
+
+private theorem pass1196 : (mixedCheck b1196 || distinguishes numericPairs b1196) = true := by
+  rw [show mixedCheck b1196 = true from (numericMixedCheck_eq b1196).symm.trans (by decide +kernel : numericMixedCheck b1196 = true), Bool.true_or]
+
+def b1197 : Bucket := ([1173, 199, 477], [[6, 5, 3, 2, 2, 2, 2, 2, 2, 1, 1]])
+
+private theorem hs1197 : b1197.2.all (fun w => decide (numericShortKey w = b1197.1)) = true := by decide +kernel
+
+private theorem pass1197 : (mixedCheck b1197 || distinguishes numericPairs b1197) = true := by
+  rw [show mixedCheck b1197 = true from (numericMixedCheck_eq b1197).symm.trans (by decide +kernel : numericMixedCheck b1197 = true), Bool.true_or]
+
+def b1198 : Bucket := ([1173, 200, 482], [[6, 4, 3, 3, 3, 3, 1, 1, 1, 1, 1, 1]])
+
+private theorem hs1198 : b1198.2.all (fun w => decide (numericShortKey w = b1198.1)) = true := by decide +kernel
+
+private theorem pass1198 : (mixedCheck b1198 || distinguishes numericPairs b1198) = true := by
+  rw [show mixedCheck b1198 = true from (numericMixedCheck_eq b1198).symm.trans (by decide +kernel : numericMixedCheck b1198 = true), Bool.true_or]
+
+def b1199 : Bucket := ([1175, 191, 453], [[6, 4, 4, 3, 3, 3, 2, 2, 1]])
+
+private theorem hs1199 : b1199.2.all (fun w => decide (numericShortKey w = b1199.1)) = true := by decide +kernel
+
+private theorem pass1199 : (mixedCheck b1199 || distinguishes numericPairs b1199) = true := by
+  rw [show mixedCheck b1199 = true from (numericMixedCheck_eq b1199).symm.trans (by decide +kernel : numericMixedCheck b1199 = true), Bool.true_or]
+
+def b1200 : Bucket := ([1175, 193, 459], [[6, 5, 3, 3, 3, 3, 2, 2, 1]])
+
+private theorem hs1200 : b1200.2.all (fun w => decide (numericShortKey w = b1200.1)) = true := by decide +kernel
+
+private theorem pass1200 : (mixedCheck b1200 || distinguishes numericPairs b1200) = true := by
+  rw [show mixedCheck b1200 = true from (numericMixedCheck_eq b1200).symm.trans (by decide +kernel : numericMixedCheck b1200 = true), Bool.true_or]
+
+def b1201 : Bucket := ([1175, 195, 466], [[7, 4, 4, 4, 3, 2, 2, 2]])
+
+private theorem hs1201 : b1201.2.all (fun w => decide (numericShortKey w = b1201.1)) = true := by decide +kernel
+
+private theorem pass1201 : (mixedCheck b1201 || distinguishes numericPairs b1201) = true := by
+  rw [show mixedCheck b1201 = true from (numericMixedCheck_eq b1201).symm.trans (by decide +kernel : numericMixedCheck b1201 = true), Bool.true_or]
+
+def b1202 : Bucket := ([1176, 192, 449], [[7, 5, 5, 3, 3, 3, 2], [7, 7, 6, 3, 3, 1, 1]])
+
+private theorem hs1202 : b1202.2.all (fun w => decide (numericShortKey w = b1202.1)) = true := by decide +kernel
+
+private theorem pass1202 : (mixedCheck b1202 || distinguishes numericPairs b1202) = true := by
+  rw [show mixedCheck b1202 = true from (numericMixedCheck_eq b1202).symm.trans (by decide +kernel : numericMixedCheck b1202 = true), Bool.true_or]
+
+def b1203 : Bucket := ([1176, 201, 469], [[7, 6, 3, 2, 2, 2, 2, 2, 2]])
+
+private theorem hs1203 : b1203.2.all (fun w => decide (numericShortKey w = b1203.1)) = true := by decide +kernel
+
+private theorem pass1203 : (mixedCheck b1203 || distinguishes numericPairs b1203) = true := by
+  rw [show mixedCheck b1203 = true from (numericMixedCheck_eq b1203).symm.trans (by decide +kernel : numericMixedCheck b1203 = true), Bool.true_or]
+
+def b1204 : Bucket := ([1177, 193, 446], [[6, 5, 5, 3, 3, 2, 2, 2]])
+
+private theorem hs1204 : b1204.2.all (fun w => decide (numericShortKey w = b1204.1)) = true := by decide +kernel
+
+private theorem pass1204 : (mixedCheck b1204 || distinguishes numericPairs b1204) = true := by
+  rw [show mixedCheck b1204 = true from (numericMixedCheck_eq b1204).symm.trans (by decide +kernel : numericMixedCheck b1204 = true), Bool.true_or]
+
+def b1205 : Bucket := ([1177, 201, 477], [[6, 5, 5, 2, 2, 2, 2, 2, 1, 1]])
+
+private theorem hs1205 : b1205.2.all (fun w => decide (numericShortKey w = b1205.1)) = true := by decide +kernel
+
+private theorem pass1205 : (mixedCheck b1205 || distinguishes numericPairs b1205) = true := by
+  rw [show mixedCheck b1205 = true from (numericMixedCheck_eq b1205).symm.trans (by decide +kernel : numericMixedCheck b1205 = true), Bool.true_or]
+
+def b1206 : Bucket := ([1177, 206, 489], [[6, 4, 4, 3, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1]])
+
+private theorem hs1206 : b1206.2.all (fun w => decide (numericShortKey w = b1206.1)) = true := by decide +kernel
+
+private theorem pass1206 : (mixedCheck b1206 || distinguishes numericPairs b1206) = true := by
+  rw [show mixedCheck b1206 = true from (numericMixedCheck_eq b1206).symm.trans (by decide +kernel : numericMixedCheck b1206 = true), Bool.true_or]
+
+def b1207 : Bucket := ([1180, 196, 470], [[7, 4, 3, 3, 3, 2, 2, 2, 2]])
+
+private theorem hs1207 : b1207.2.all (fun w => decide (numericShortKey w = b1207.1)) = true := by decide +kernel
+
+private theorem pass1207 : (mixedCheck b1207 || distinguishes numericPairs b1207) = true := by
+  rw [show mixedCheck b1207 = true from (numericMixedCheck_eq b1207).symm.trans (by decide +kernel : numericMixedCheck b1207 = true), Bool.true_or]
+
+def b1208 : Bucket := ([1180, 208, 502], [[7, 4, 3, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]])
+
+private theorem hs1208 : b1208.2.all (fun w => decide (numericShortKey w = b1208.1)) = true := by decide +kernel
+
+private theorem pass1208 : (mixedCheck b1208 || distinguishes numericPairs b1208) = true := by
+  rw [show mixedCheck b1208 = true from (numericMixedCheck_eq b1208).symm.trans (by decide +kernel : numericMixedCheck b1208 = true), Bool.true_or]
+
+def b1209 : Bucket := ([1180, 212, 544], [[8, 3, 3, 3, 2, 2, 2, 1, 1, 1, 1, 1]])
+
+private theorem hs1209 : b1209.2.all (fun w => decide (numericShortKey w = b1209.1)) = true := by decide +kernel
+
+private theorem pass1209 : (mixedCheck b1209 || distinguishes numericPairs b1209) = true := by
+  rw [show mixedCheck b1209 = true from (numericMixedCheck_eq b1209).symm.trans (by decide +kernel : numericMixedCheck b1209 = true), Bool.true_or]
+
+def b1210 : Bucket := ([1180, 216, 550], [[9, 4, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1], [10, 3, 3, 3, 2, 2, 2, 1, 1, 1], [10, 7, 4, 1, 1, 1, 1, 1, 1, 1]])
+
+private theorem hs1210 : b1210.2.all (fun w => decide (numericShortKey w = b1210.1)) = true := by decide +kernel
+
+private theorem pass1210 : (mixedCheck b1210 || distinguishes numericPairs b1210) = true := by
+  have pass : numericMixedCheck b1210 = true :=
+    numericMixedCheck_of_triple (a := [9, 4, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1]) (b := [10, 3, 3, 3, 2, 2, 2, 1, 1, 1]) (c := [10, 7, 4, 1, 1, 1, 1, 1, 1, 1]) rfl
+      (numericEmptyRows_ne_of_return [9, 4, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1] [10, 3, 3, 3, 2, 2, 2, 1, 1, 1] 97 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel))
+      (numericEmptyRows_ne_of_return [9, 4, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1] [10, 7, 4, 1, 1, 1, 1, 1, 1, 1] 97 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel))
+      (by decide +kernel) (by decide +kernel)
+  rw [← numericMixedCheck_eq b1210, pass, Bool.true_or]
+
+def b1211 : Bucket := ([1181, 193, 464], [[6, 4, 3, 3, 3, 3, 2, 2, 1, 1]])
+
+private theorem hs1211 : b1211.2.all (fun w => decide (numericShortKey w = b1211.1)) = true := by decide +kernel
+
+private theorem pass1211 : (mixedCheck b1211 || distinguishes numericPairs b1211) = true := by
+  rw [show mixedCheck b1211 = true from (numericMixedCheck_eq b1211).symm.trans (by decide +kernel : numericMixedCheck b1211 = true), Bool.true_or]
+
+def b1212 : Bucket := ([1182, 191, 455], [[6, 4, 4, 4, 3, 3, 2, 1, 1]])
+
+private theorem hs1212 : b1212.2.all (fun w => decide (numericShortKey w = b1212.1)) = true := by decide +kernel
+
+private theorem pass1212 : (mixedCheck b1212 || distinguishes numericPairs b1212) = true := by
+  rw [show mixedCheck b1212 = true from (numericMixedCheck_eq b1212).symm.trans (by decide +kernel : numericMixedCheck b1212 = true), Bool.true_or]
+
+def b1213 : Bucket := ([1182, 199, 470], [[7, 7, 3, 3, 3, 3, 1, 1]])
+
+private theorem hs1213 : b1213.2.all (fun w => decide (numericShortKey w = b1213.1)) = true := by decide +kernel
+
+private theorem pass1213 : (mixedCheck b1213 || distinguishes numericPairs b1213) = true := by
+  rw [show mixedCheck b1213 = true from (numericMixedCheck_eq b1213).symm.trans (by decide +kernel : numericMixedCheck b1213 = true), Bool.true_or]
+
+def b1214 : Bucket := ([1182, 216, 526], [[9, 4, 3, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]])
+
+private theorem hs1214 : b1214.2.all (fun w => decide (numericShortKey w = b1214.1)) = true := by decide +kernel
+
+private theorem pass1214 : (mixedCheck b1214 || distinguishes numericPairs b1214) = true := by
+  rw [show mixedCheck b1214 = true from (numericMixedCheck_eq b1214).symm.trans (by decide +kernel : numericMixedCheck b1214 = true), Bool.true_or]
+
+def b1215 : Bucket := ([1183, 195, 470], [[6, 4, 4, 4, 3, 3, 1, 1, 1, 1]])
+
+private theorem hs1215 : b1215.2.all (fun w => decide (numericShortKey w = b1215.1)) = true := by decide +kernel
+
+private theorem pass1215 : (mixedCheck b1215 || distinguishes numericPairs b1215) = true := by
+  rw [show mixedCheck b1215 = true from (numericMixedCheck_eq b1215).symm.trans (by decide +kernel : numericMixedCheck b1215 = true), Bool.true_or]
+
+def chunk18 : List Bucket := [b1152, b1153, b1154, b1155, b1156, b1157, b1158, b1159, b1160, b1161, b1162, b1163, b1164, b1165, b1166, b1167, b1168, b1169, b1170, b1171, b1172, b1173, b1174, b1175, b1176, b1177, b1178, b1179, b1180, b1181, b1182, b1183, b1184, b1185, b1186, b1187, b1188, b1189, b1190, b1191, b1192, b1193, b1194, b1195, b1196, b1197, b1198, b1199, b1200, b1201, b1202, b1203, b1204, b1205, b1206, b1207, b1208, b1209, b1210, b1211, b1212, b1213, b1214, b1215]
+
+theorem chunk18_checks : chunk18.all (fun g => mixedCheck g || distinguishes numericPairs g) = true := by
+  simp only [chunk18, List.all_cons, List.all_nil, Bool.true_and, pass1152, pass1153, pass1154, pass1155, pass1156, pass1157, pass1158, pass1159, pass1160, pass1161, pass1162, pass1163, pass1164, pass1165, pass1166, pass1167, pass1168, pass1169, pass1170, pass1171, pass1172, pass1173, pass1174, pass1175, pass1176, pass1177, pass1178, pass1179, pass1180, pass1181, pass1182, pass1183, pass1184, pass1185, pass1186, pass1187, pass1188, pass1189, pass1190, pass1191, pass1192, pass1193, pass1194, pass1195, pass1196, pass1197, pass1198, pass1199, pass1200, pass1201, pass1202, pass1203, pass1204, pass1205, pass1206, pass1207, pass1208, pass1209, pass1210, pass1211, pass1212, pass1213, pass1214, pass1215]
+
+theorem chunk18_keys : chunk18.all (fun g => g.2.all (fun w => decide (numericShortKey w = g.1))) = true := by
+  simp only [chunk18, List.all_cons, List.all_nil, Bool.true_and, hs1152, hs1153, hs1154, hs1155, hs1156, hs1157, hs1158, hs1159, hs1160, hs1161, hs1162, hs1163, hs1164, hs1165, hs1166, hs1167, hs1168, hs1169, hs1170, hs1171, hs1172, hs1173, hs1174, hs1175, hs1176, hs1177, hs1178, hs1179, hs1180, hs1181, hs1182, hs1183, hs1184, hs1185, hs1186, hs1187, hs1188, hs1189, hs1190, hs1191, hs1192, hs1193, hs1194, hs1195, hs1196, hs1197, hs1198, hs1199, hs1200, hs1201, hs1202, hs1203, hs1204, hs1205, hs1206, hs1207, hs1208, hs1209, hs1210, hs1211, hs1212, hs1213, hs1214, hs1215]
+
+end AllDiagrams.NumericCompact28

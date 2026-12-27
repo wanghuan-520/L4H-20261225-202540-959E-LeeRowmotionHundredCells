@@ -1,0 +1,470 @@
+building Numeric32Chunk10
+real 53.02
+user 46.23
+sys 16.96
+strict Numeric32Chunk10 OK
+real 80.36
+user 44.56
+sys 17.57
+checked Numeric32Chunk10 OK
+building Numeric32Chunk00
+real 23.43
+user 16.46
+sys 15.66
+strict Numeric32Chunk00 OK
+real 26.52
+user 14.16
+sys 12.23
+checked Numeric32Chunk00 OK
+building Numeric32Chunk01
+real 13.77
+user 9.99
+sys 14.73
+strict Numeric32Chunk01 OK
+real 20.62
+user 8.39
+sys 12.13
+checked Numeric32Chunk01 OK
+building Numeric32Chunk02
+real 14.14
+user 10.31
+sys 14.37
+strict Numeric32Chunk02 OK
+real 21.10
+user 8.74
+sys 12.24
+checked Numeric32Chunk02 OK
+building Numeric32Chunk03
+real 18.95
+user 14.97
+sys 12.74
+strict Numeric32Chunk03 OK
+real 25.86
+user 13.28
+sys 12.39
+checked Numeric32Chunk03 OK
+building Numeric32Chunk04
+real 13.59
+user 9.81
+sys 12.84
+strict Numeric32Chunk04 OK
+real 20.60
+user 8.16
+sys 12.29
+checked Numeric32Chunk04 OK
+building Numeric32Chunk05
+real 13.62
+user 9.92
+sys 12.13
+strict Numeric32Chunk05 OK
+real 20.79
+user 8.35
+sys 12.28
+checked Numeric32Chunk05 OK
+building Numeric32Chunk06
+real 13.97
+user 10.22
+sys 12.11
+strict Numeric32Chunk06 OK
+real 20.97
+user 8.48
+sys 12.35
+checked Numeric32Chunk06 OK
+building Numeric32Chunk07
+real 13.92
+user 10.12
+sys 12.36
+strict Numeric32Chunk07 OK
+real 20.89
+user 8.39
+sys 12.35
+checked Numeric32Chunk07 OK
+building Numeric32Chunk08
+real 14.03
+user 10.35
+sys 11.67
+strict Numeric32Chunk08 OK
+real 21.20
+user 8.67
+sys 12.39
+checked Numeric32Chunk08 OK
+building Numeric32Chunk09
+real 13.88
+user 10.18
+sys 11.92
+strict Numeric32Chunk09 OK
+real 21.05
+user 8.59
+sys 12.30
+checked Numeric32Chunk09 OK
+building Numeric32Chunk11
+real 14.08
+user 10.31
+sys 11.45
+strict Numeric32Chunk11 OK
+real 20.98
+user 8.53
+sys 12.31
+checked Numeric32Chunk11 OK
+building Numeric32Chunk12
+real 15.36
+user 11.59
+sys 11.94
+strict Numeric32Chunk12 OK
+real 22.45
+user 9.96
+sys 12.35
+checked Numeric32Chunk12 OK
+building Numeric32Chunk13
+real 14.18
+user 10.43
+sys 12.56
+strict Numeric32Chunk13 OK
+real 21.18
+user 8.79
+sys 12.24
+checked Numeric32Chunk13 OK
+building Numeric32Chunk14
+real 14.34
+user 10.64
+sys 12.17
+strict Numeric32Chunk14 OK
+real 21.40
+user 8.98
+sys 12.26
+checked Numeric32Chunk14 OK
+building Numeric32Chunk15
+real 14.33
+user 10.55
+sys 12.50
+strict Numeric32Chunk15 OK
+real 21.35
+user 8.95
+sys 12.24
+checked Numeric32Chunk15 OK
+building Numeric32Chunk16
+real 14.34
+user 10.58
+sys 12.44
+strict Numeric32Chunk16 OK
+real 21.48
+user 8.96
+sys 12.35
+checked Numeric32Chunk16 OK
+building Numeric32Chunk17
+real 14.24
+user 10.43
+sys 12.41
+strict Numeric32Chunk17 OK
+real 21.04
+user 8.61
+sys 12.29
+checked Numeric32Chunk17 OK
+building Numeric32Chunk18
+real 28.58
+user 24.32
+sys 12.64
+strict Numeric32Chunk18 OK
+real 35.91
+user 22.78
+sys 12.72
+checked Numeric32Chunk18 OK
+building Numeric32Chunk19
+real 15.75
+user 10.08
+sys 12.99
+strict Numeric32Chunk19 OK
+real 21.38
+user 8.41
+sys 12.36
+checked Numeric32Chunk19 OK
+building Numeric32Chunk20
+real 14.58
+user 10.80
+sys 12.83
+strict Numeric32Chunk20 OK
+real 22.17
+user 9.65
+sys 12.34
+checked Numeric32Chunk20 OK
+building Numeric32Chunk21
+real 18.17
+user 14.33
+sys 12.13
+strict Numeric32Chunk21 OK
+real 25.21
+user 12.62
+sys 12.41
+checked Numeric32Chunk21 OK
+building Numeric32Chunk22
+real 19.29
+user 15.37
+sys 12.76
+strict Numeric32Chunk22 OK
+real 26.41
+user 13.70
+sys 12.52
+checked Numeric32Chunk22 OK
+building Numeric32Chunk23
+real 14.80
+user 10.92
+sys 12.78
+strict Numeric32Chunk23 OK
+real 21.91
+user 9.38
+sys 12.36
+checked Numeric32Chunk23 OK
+building Numeric32Chunk24
+real 14.82
+user 11.05
+sys 12.63
+strict Numeric32Chunk24 OK
+real 22.12
+user 9.41
+sys 12.53
+checked Numeric32Chunk24 OK
+building Numeric32Chunk25
+real 14.77
+user 10.92
+sys 12.62
+strict Numeric32Chunk25 OK
+real 21.79
+user 9.32
+sys 12.31
+checked Numeric32Chunk25 OK
+building Numeric32Chunk26
+real 17.06
+user 13.11
+sys 12.31
+strict Numeric32Chunk26 OK
+real 24.13
+user 11.44
+sys 12.50
+checked Numeric32Chunk26 OK
+building Numeric32Chunk27
+real 17.51
+user 13.60
+sys 14.39
+strict Numeric32Chunk27 OK
+real 24.32
+user 12.00
+sys 12.19
+checked Numeric32Chunk27 OK
+building Numeric32Chunk28
+real 14.81
+user 10.97
+sys 14.31
+strict Numeric32Chunk28 OK
+real 23.31
+user 9.34
+sys 12.97
+checked Numeric32Chunk28 OK
+building Numeric32Chunk29
+real 15.75
+user 11.07
+sys 14.95
+strict Numeric32Chunk29 OK
+real 22.18
+user 9.29
+sys 12.31
+checked Numeric32Chunk29 OK
+building Numeric32Chunk30
+real 14.89
+user 10.95
+sys 14.72
+strict Numeric32Chunk30 OK
+real 21.58
+user 9.28
+sys 12.20
+checked Numeric32Chunk30 OK
+building Numeric32Chunk31
+real 15.35
+user 11.42
+sys 15.13
+strict Numeric32Chunk31 OK
+real 22.15
+user 9.89
+sys 12.14
+checked Numeric32Chunk31 OK
+building Numeric32Chunk32
+real 11.19
+user 7.74
+sys 7.87
+strict Numeric32Chunk32 OK
+real 19.32
+user 7.12
+sys 12.10
+checked Numeric32Chunk32 OK
+building Coverage32Table
+real 5.47
+user 2.23
+sys 3.19
+strict Coverage32Table OK
+real 15.08
+user 2.97
+sys 12.03
+checked Coverage32Table OK
+building Coverage32Width01
+real 23.05
+user 18.71
+sys 4.19
+strict Coverage32Width01 OK
+real 33.30
+user 19.60
+sys 13.41
+checked Coverage32Width01 OK
+building Coverage32Width02
+real 26.02
+user 19.00
+sys 4.83
+strict Coverage32Width02 OK
+real 38.60
+user 19.98
+sys 14.02
+checked Coverage32Width02 OK
+building Coverage32Width03
+real 27.85
+user 20.00
+sys 5.23
+strict Coverage32Width03 OK
+real 38.76
+user 20.64
+sys 14.53
+checked Coverage32Width03 OK
+building Coverage32Width04
+real 28.79
+user 21.23
+sys 5.38
+strict Coverage32Width04 OK
+real 49.73
+user 22.38
+sys 16.31
+checked Coverage32Width04 OK
+building Coverage32Width05
+real 32.06
+user 23.76
+sys 5.93
+strict Coverage32Width05 OK
+real 60.28
+user 24.46
+sys 17.38
+checked Coverage32Width05 OK
+building Coverage32Width06
+real 34.79
+user 26.01
+sys 6.27
+strict Coverage32Width06 OK
+real 66.70
+user 26.91
+sys 18.46
+checked Coverage32Width06 OK
+building Coverage32Width07
+real 38.88
+user 27.49
+sys 7.73
+strict Coverage32Width07 OK
+real 76.22
+user 28.43
+sys 21.78
+checked Coverage32Width07 OK
+building Coverage32Width08
+real 35.81
+user 26.23
+sys 6.15
+strict Coverage32Width08 OK
+real 69.34
+user 27.71
+sys 18.51
+checked Coverage32Width08 OK
+building Coverage32Width09
+real 33.64
+user 24.22
+sys 5.61
+strict Coverage32Width09 OK
+real 66.29
+user 25.22
+sys 17.90
+checked Coverage32Width09 OK
+building Coverage32Width10
+real 29.20
+user 21.62
+sys 5.01
+strict Coverage32Width10 OK
+real 54.47
+user 22.59
+sys 16.82
+checked Coverage32Width10 OK
+building Coverage32Width11
+real 28.22
+user 20.68
+sys 5.29
+strict Coverage32Width11 OK
+real 44.25
+user 21.41
+sys 15.87
+checked Coverage32Width11 OK
+building Coverage32Width12
+real 27.92
+user 20.09
+sys 5.43
+strict Coverage32Width12 OK
+real 40.80
+user 20.91
+sys 15.25
+checked Coverage32Width12 OK
+building Coverage32Width13
+real 27.93
+user 19.82
+sys 5.55
+strict Coverage32Width13 OK
+real 36.41
+user 20.15
+sys 14.32
+checked Coverage32Width13 OK
+building Coverage32Width14
+real 26.64
+user 19.38
+sys 4.95
+strict Coverage32Width14 OK
+real 37.33
+user 20.00
+sys 14.09
+checked Coverage32Width14 OK
+building Coverage32Width15
+real 26.75
+user 19.50
+sys 4.90
+strict Coverage32Width15 OK
+real 38.50
+user 20.11
+sys 14.32
+checked Coverage32Width15 OK
+building Coverage32Width16
+real 26.41
+user 19.38
+sys 4.77
+strict Coverage32Width16 OK
+real 45.24
+user 21.17
+sys 15.74
+checked Coverage32Width16 OK
+building NumericCompact32HeadCoverage
+'AllDiagrams.NumericCompact32.no_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 29.29
+user 20.65
+sys 5.37
+strict NumericCompact32HeadCoverage OK
+real 41.18
+user 20.83
+sys 14.60
+checked NumericCompact32HeadCoverage OK
+building NumericThroughThirtyTwoHead
+'AllDiagrams.Compact.no_collision_through_thirty_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 8.24
+user 2.43
+sys 3.40
+strict NumericThroughThirtyTwoHead OK
+real 15.71
+user 3.16
+sys 12.40
+checked NumericThroughThirtyTwoHead OK
