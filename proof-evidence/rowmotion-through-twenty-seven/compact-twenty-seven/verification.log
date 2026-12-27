@@ -1,0 +1,371 @@
+building Numeric27Chunk00
+real 14.87
+user 11.37
+sys 6.21
+strict Numeric27Chunk00 OK
+real 24.94
+user 11.01
+sys 13.68
+checked Numeric27Chunk00 OK
+building Numeric27Chunk01
+real 8.25
+user 5.16
+sys 5.95
+strict Numeric27Chunk01 OK
+real 16.42
+user 4.83
+sys 11.46
+checked Numeric27Chunk01 OK
+building Numeric27Chunk02
+real 228.02
+user 57.85
+sys 131.50
+strict Numeric27Chunk02 OK
+real 255.04
+user 57.90
+sys 127.78
+checked Numeric27Chunk02 OK
+building Numeric27Chunk03
+real 12.09
+user 5.53
+sys 5.69
+strict Numeric27Chunk03 OK
+real 17.41
+user 5.05
+sys 11.38
+checked Numeric27Chunk03 OK
+building Numeric27Chunk04
+real 9.58
+user 5.36
+sys 6.02
+strict Numeric27Chunk04 OK
+real 16.53
+user 4.87
+sys 10.98
+checked Numeric27Chunk04 OK
+building Numeric27Chunk05
+real 8.28
+user 5.15
+sys 5.36
+strict Numeric27Chunk05 OK
+real 15.57
+user 4.78
+sys 10.66
+checked Numeric27Chunk05 OK
+building Numeric27Chunk06
+real 93.91
+user 44.12
+sys 44.71
+strict Numeric27Chunk06 OK
+real 136.53
+user 44.38
+sys 66.06
+checked Numeric27Chunk06 OK
+building Numeric27Chunk07
+real 206.44
+user 58.00
+sys 124.87
+strict Numeric27Chunk07 OK
+real 178.28
+user 53.84
+sys 76.41
+checked Numeric27Chunk07 OK
+building Numeric27Chunk08
+real 12.95
+user 5.44
+sys 6.45
+strict Numeric27Chunk08 OK
+real 16.21
+user 5.00
+sys 10.70
+checked Numeric27Chunk08 OK
+building Numeric27Chunk09
+real 8.39
+user 5.21
+sys 5.86
+strict Numeric27Chunk09 OK
+real 15.56
+user 4.84
+sys 10.64
+checked Numeric27Chunk09 OK
+building PeriodComparison
+real 4.94
+user 2.12
+sys 2.79
+strict PeriodComparison OK
+real 13.95
+user 2.59
+sys 10.64
+checked PeriodComparison OK
+building Numeric27Chunk10
+real 9.89
+user 6.82
+sys 5.97
+strict Numeric27Chunk10 OK
+real 16.85
+user 6.46
+sys 10.30
+checked Numeric27Chunk10 OK
+building Numeric27Chunk13
+real 14.29
+user 11.09
+sys 5.64
+strict Numeric27Chunk13 OK
+real 21.02
+user 10.44
+sys 10.47
+checked Numeric27Chunk13 OK
+building Numeric27Chunk14
+real 9.21
+user 6.18
+sys 5.58
+strict Numeric27Chunk14 OK
+real 16.32
+user 5.81
+sys 10.41
+checked Numeric27Chunk14 OK
+building Numeric27Chunk11
+real 8.00
+user 4.98
+sys 5.97
+strict Numeric27Chunk11 OK
+real 15.02
+user 4.66
+sys 10.29
+checked Numeric27Chunk11 OK
+building Numeric27Chunk12
+real 8.08
+user 5.03
+sys 5.79
+strict Numeric27Chunk12 OK
+real 15.09
+user 4.76
+sys 10.25
+checked Numeric27Chunk12 OK
+building Numeric27Chunk15
+real 8.19
+user 5.14
+sys 5.92
+strict Numeric27Chunk15 OK
+real 15.27
+user 4.86
+sys 10.32
+checked Numeric27Chunk15 OK
+building Numeric27Chunk16
+real 8.39
+user 5.36
+sys 5.79
+strict Numeric27Chunk16 OK
+real 15.33
+user 4.92
+sys 10.33
+checked Numeric27Chunk16 OK
+building Numeric27Chunk17
+real 8.31
+user 5.30
+sys 5.77
+strict Numeric27Chunk17 OK
+real 15.35
+user 4.98
+sys 10.28
+checked Numeric27Chunk17 OK
+building Numeric27Chunk18
+real 8.29
+user 5.20
+sys 6.01
+strict Numeric27Chunk18 OK
+real 15.32
+user 4.92
+sys 10.30
+checked Numeric27Chunk18 OK
+building Numeric27Chunk19
+real 8.49
+user 5.40
+sys 5.84
+strict Numeric27Chunk19 OK
+real 15.56
+user 5.16
+sys 10.30
+checked Numeric27Chunk19 OK
+building Numeric27Chunk20
+real 8.54
+user 5.33
+sys 6.15
+strict Numeric27Chunk20 OK
+real 15.37
+user 5.00
+sys 10.30
+checked Numeric27Chunk20 OK
+building Numeric27Chunk21
+real 8.45
+user 5.35
+sys 5.96
+strict Numeric27Chunk21 OK
+real 15.30
+user 5.00
+sys 10.23
+checked Numeric27Chunk21 OK
+building Numeric27Chunk22
+real 8.40
+user 5.35
+sys 5.87
+strict Numeric27Chunk22 OK
+real 15.40
+user 5.09
+sys 10.22
+checked Numeric27Chunk22 OK
+building Numeric27Chunk23
+real 6.86
+user 3.87
+sys 3.76
+strict Numeric27Chunk23 OK
+real 14.42
+user 3.96
+sys 10.37
+checked Numeric27Chunk23 OK
+building Coverage27Table
+real 4.92
+user 2.04
+sys 2.82
+strict Coverage27Table OK
+real 12.89
+user 2.57
+sys 10.25
+checked Coverage27Table OK
+building Coverage27Width01
+real 9.79
+user 6.85
+sys 2.89
+strict Coverage27Width01 OK
+real 17.87
+user 7.37
+sys 10.40
+checked Coverage27Width01 OK
+building Coverage27Width02
+real 10.04
+user 7.01
+sys 2.97
+strict Coverage27Width02 OK
+real 17.98
+user 7.49
+sys 10.40
+checked Coverage27Width02 OK
+building Coverage27Width03
+real 10.50
+user 7.42
+sys 3.02
+strict Coverage27Width03 OK
+real 18.41
+user 7.92
+sys 10.40
+checked Coverage27Width03 OK
+building Coverage27Width04
+real 12.47
+user 9.20
+sys 3.20
+strict Coverage27Width04 OK
+real 20.19
+user 9.55
+sys 10.55
+checked Coverage27Width04 OK
+building Coverage27Width05
+real 16.92
+user 13.10
+sys 3.71
+strict Coverage27Width05 OK
+real 24.39
+user 13.53
+sys 10.68
+checked Coverage27Width05 OK
+building Coverage27Width06
+real 23.09
+user 17.17
+sys 5.48
+strict Coverage27Width06 OK
+real 31.76
+user 17.76
+sys 12.61
+checked Coverage27Width06 OK
+building Coverage27Width07
+real 21.49
+user 15.41
+sys 4.41
+strict Coverage27Width07 OK
+real 27.17
+user 15.63
+sys 10.87
+checked Coverage27Width07 OK
+building Coverage27Width08
+real 14.58
+user 11.08
+sys 3.27
+strict Coverage27Width08 OK
+real 21.96
+user 11.28
+sys 10.57
+checked Coverage27Width08 OK
+building Coverage27Width09
+real 11.39
+user 8.28
+sys 3.05
+strict Coverage27Width09 OK
+real 19.34
+user 8.76
+sys 10.48
+checked Coverage27Width09 OK
+building Coverage27Width10
+real 10.30
+user 7.28
+sys 2.96
+strict Coverage27Width10 OK
+real 18.18
+user 7.69
+sys 10.39
+checked Coverage27Width10 OK
+building Coverage27Width11
+real 9.98
+user 6.93
+sys 2.99
+strict Coverage27Width11 OK
+real 17.78
+user 7.39
+sys 10.30
+checked Coverage27Width11 OK
+building Coverage27Width12
+real 9.83
+user 6.83
+sys 2.95
+strict Coverage27Width12 OK
+real 17.86
+user 7.35
+sys 10.43
+checked Coverage27Width12 OK
+building Coverage27Width13
+real 15.53
+user 12.16
+sys 3.28
+strict Coverage27Width13 OK
+real 33.07
+user 12.74
+sys 19.69
+checked Coverage27Width13 OK
+building NumericCompact27HeadCoverage
+'AllDiagrams.NumericCompact27.no_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 12.59
+user 7.64
+sys 4.79
+strict NumericCompact27HeadCoverage OK
+real 30.90
+user 8.43
+sys 21.73
+checked NumericCompact27HeadCoverage OK
+building NumericThroughTwentySevenHead
+'AllDiagrams.Compact.no_collision_through_twenty_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 7.27
+user 2.24
+sys 4.68
+strict NumericThroughTwentySevenHead OK
+real 21.26
+user 2.79
+sys 17.97
+checked NumericThroughTwentySevenHead OK

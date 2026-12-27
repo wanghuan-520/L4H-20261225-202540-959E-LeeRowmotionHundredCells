@@ -1,0 +1,16 @@
+nontranspose full-bag collisions 0
+area 27, all 3010, full bags 1512, narrow 1603, keys 1504, bucket sizes {1: 1405, 2: 99}
+nontranspose short-key pairs 8
+narrow row pair checks
+(133, 105, 0) (2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) (6, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) length lengths 22 67 singletons 3 13 fourths 0 0
+(703, 171, 331) (4, 4, 3, 3, 3, 2, 2, 2, 1, 1, 1, 1) (4, 4, 4, 3, 3, 2, 2, 2, 1, 1, 1) unresolved lengths 72 72 singletons 2 2 fourths 173 173
+(657, 165, 307) (4, 4, 3, 3, 3, 2, 2, 2, 2, 1, 1) (4, 4, 3, 3, 3, 3, 2, 2, 1, 1, 1) length lengths 30 57 singletons 2 3 fourths 157 157
+(961, 177, 389) (5, 4, 4, 3, 3, 2, 2, 2, 1, 1) (5, 5, 4, 4, 3, 2, 2, 1, 1) length lengths 91 34 singletons 5 2 fourths 301 301
+(934, 175, 381) (5, 4, 4, 3, 3, 3, 2, 1, 1, 1) (5, 5, 4, 3, 3, 3, 2, 1, 1) length lengths 72 213 singletons 6 7 fourths 288 288
+(851, 169, 349) (5, 4, 4, 3, 3, 3, 2, 2, 1) (5, 4, 4, 4, 3, 3, 2, 1, 1) length lengths 54 314 singletons 3 9 fourths 252 252
+(945, 177, 385) (5, 4, 4, 4, 3, 2, 2, 1, 1, 1) (5, 5, 4, 3, 3, 2, 2, 2, 1) length lengths 242 104 singletons 10 5 fourths 292 292
+(460, 180, 252) (9, 4, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) (9, 9, 1, 1, 1, 1, 1, 1, 1, 1, 1) length lengths 261 100 singletons 16 11 fourths 0 0
+stage counts {'length': 7, 'unresolved': 1}
+remaining (4, 4, 3, 3, 3, 2, 2, 2, 1, 1, 1, 1) global histogram [(0, 1), (1, 27), (2, 171), (3, 331), (4, 173)] empty histogram [(0, 1), (1, 2), (2, 16), (3, 36), (4, 17)] orbit lengths [(43, 1), (57, 4), (72, 6)]
+remaining (4, 4, 4, 3, 3, 2, 2, 2, 1, 1, 1) global histogram [(0, 1), (1, 27), (2, 171), (3, 331), (4, 173)] empty histogram [(0, 1), (1, 2), (2, 17), (3, 34), (4, 18)] orbit lengths [(43, 1), (57, 4), (72, 6)]
+elapsed 79.235
