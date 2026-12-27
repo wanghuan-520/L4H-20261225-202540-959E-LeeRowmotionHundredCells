@@ -1,0 +1,309 @@
+'AllDiagrams.exact_bucket_numeric_pairs_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 140.75
+user 3.81
+sys 22.04
+strict NumericEmptyPairs OK
+real 75.80
+user 2.82
+sys 16.84
+checked NumericEmptyPairs OK
+real 32.57
+user 29.27
+sys 7.27
+strict Numeric26Chunk00 OK
+real 38.26
+user 28.02
+sys 10.02
+checked Numeric26Chunk00 OK
+real 21.83
+user 18.78
+sys 7.03
+strict Numeric26Chunk01 OK
+real 28.05
+user 18.00
+sys 9.87
+checked Numeric26Chunk01 OK
+real 7.54
+user 5.21
+sys 6.28
+strict Numeric26Chunk02 OK
+real 13.75
+user 4.40
+sys 9.27
+checked Numeric26Chunk02 OK
+real 68.63
+user 47.14
+sys 23.24
+strict Numeric26Chunk03 OK
+real 106.71
+user 46.10
+sys 29.24
+checked Numeric26Chunk03 OK
+real 10.33
+user 5.24
+sys 6.53
+strict Numeric26Chunk04 OK
+real 13.77
+user 4.36
+sys 9.21
+checked Numeric26Chunk04 OK
+real 7.53
+user 5.20
+sys 6.40
+strict Numeric26Chunk05 OK
+real 13.69
+user 4.36
+sys 9.25
+checked Numeric26Chunk05 OK
+real 7.62
+user 5.37
+sys 6.10
+strict Numeric26Chunk06 OK
+real 13.75
+user 4.47
+sys 9.21
+checked Numeric26Chunk06 OK
+real 655.56
+user 70.78
+sys 241.28
+strict Numeric26Chunk07 OK
+real 677.35
+user 68.46
+sys 230.59
+checked Numeric26Chunk07 OK
+real 10.85
+user 5.38
+sys 6.70
+strict Numeric26Chunk08 OK
+real 14.35
+user 4.55
+sys 9.28
+checked Numeric26Chunk08 OK
+real 7.53
+user 5.17
+sys 6.26
+strict Numeric26Chunk09 OK
+real 13.67
+user 4.35
+sys 9.21
+checked Numeric26Chunk09 OK
+real 83.25
+user 48.81
+sys 33.96
+strict Numeric26Chunk10 OK
+real 166.57
+user 50.27
+sys 77.91
+checked Numeric26Chunk10 OK
+real 10.03
+user 5.32
+sys 6.23
+strict Numeric26Chunk11 OK
+real 14.19
+user 4.46
+sys 9.23
+checked Numeric26Chunk11 OK
+real 7.77
+user 5.51
+sys 5.79
+strict Numeric26Chunk12 OK
+real 13.88
+user 4.60
+sys 9.18
+checked Numeric26Chunk12 OK
+real 639.96
+user 67.94
+sys 223.35
+strict Numeric26Chunk13 OK
+real 477.65
+user 66.05
+sys 209.43
+checked Numeric26Chunk13 OK
+real 11.08
+user 5.34
+sys 6.83
+strict Numeric26Chunk14 OK
+real 14.77
+user 4.56
+sys 9.54
+checked Numeric26Chunk14 OK
+real 2889.58
+user 90.77
+sys 487.65
+strict Numeric26Chunk15 OK
+real 3233.76
+user 90.30
+sys 531.84
+checked Numeric26Chunk15 OK
+real 13.20
+user 6.70
+sys 8.18
+strict Numeric26Chunk16 OK
+real 15.51
+user 5.41
+sys 9.75
+checked Numeric26Chunk16 OK
+real 9.05
+user 6.60
+sys 5.88
+strict Numeric26Chunk17 OK
+real 14.62
+user 5.18
+sys 9.32
+checked Numeric26Chunk17 OK
+real 7.95
+user 5.56
+sys 6.20
+strict Numeric26Chunk18 OK
+real 14.24
+user 4.92
+sys 9.24
+checked Numeric26Chunk18 OK
+'AllDiagrams.toySplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+checked CoverageHeadSplit OK
+building Coverage26Table
+real 24.95
+user 2.35
+sys 5.40
+strict Coverage26Table OK
+real 12.34
+user 2.38
+sys 9.42
+checked Coverage26Table OK
+building Coverage26Width01
+real 9.83
+user 6.25
+sys 3.47
+strict Coverage26Width01 OK
+real 15.70
+user 6.15
+sys 9.46
+checked Coverage26Width01 OK
+building Coverage26Width02
+real 8.79
+user 5.98
+sys 2.76
+strict Coverage26Width02 OK
+real 15.90
+user 6.35
+sys 9.46
+checked Coverage26Width02 OK
+building Coverage26Width03
+real 9.39
+user 6.42
+sys 2.90
+strict Coverage26Width03 OK
+real 16.27
+user 6.71
+sys 9.46
+checked Coverage26Width03 OK
+building Coverage26Width04
+real 10.75
+user 7.65
+sys 3.04
+strict Coverage26Width04 OK
+real 17.45
+user 7.89
+sys 9.47
+checked Coverage26Width04 OK
+building Coverage26Width05
+real 13.56
+user 10.25
+sys 3.21
+strict Coverage26Width05 OK
+real 20.29
+user 10.51
+sys 9.65
+checked Coverage26Width05 OK
+building Coverage26Width06
+real 16.62
+user 12.64
+sys 3.83
+strict Coverage26Width06 OK
+real 23.87
+user 13.79
+sys 9.88
+checked Coverage26Width06 OK
+building Coverage26Width07
+real 15.81
+user 12.19
+sys 3.53
+strict Coverage26Width07 OK
+real 23.18
+user 12.37
+sys 10.65
+checked Coverage26Width07 OK
+building Coverage26Width08
+real 12.48
+user 9.01
+sys 3.40
+strict Coverage26Width08 OK
+real 20.04
+user 9.37
+sys 10.55
+checked Coverage26Width08 OK
+building Coverage26Width09
+real 10.69
+user 7.38
+sys 3.25
+strict Coverage26Width09 OK
+real 18.35
+user 7.75
+sys 10.48
+checked Coverage26Width09 OK
+building Coverage26Width10
+real 10.21
+user 6.87
+sys 3.28
+strict Coverage26Width10 OK
+real 16.93
+user 6.76
+sys 10.08
+checked Coverage26Width10 OK
+building Coverage26Width11
+real 9.30
+user 6.23
+sys 3.02
+strict Coverage26Width11 OK
+real 16.69
+user 6.57
+sys 10.01
+checked Coverage26Width11 OK
+building Coverage26Width12
+real 9.13
+user 6.13
+sys 2.94
+strict Coverage26Width12 OK
+real 16.49
+user 6.52
+sys 9.89
+checked Coverage26Width12 OK
+building Coverage26Width13
+real 9.13
+user 6.12
+sys 2.95
+strict Coverage26Width13 OK
+real 16.50
+user 6.46
+sys 9.95
+checked Coverage26Width13 OK
+building NumericCompact26HeadCoverage
+'AllDiagrams.NumericCompact26.no_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 9.55
+user 6.54
+sys 2.95
+strict NumericCompact26HeadCoverage OK
+real 16.89
+user 6.87
+sys 9.94
+checked NumericCompact26HeadCoverage OK
+building NumericThroughTwentySixHead
+'AllDiagrams.Compact.no_collision_through_twenty_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 5.16
+user 2.08
+sys 2.88
+strict NumericThroughTwentySixHead OK
+real 12.42
+user 2.49
+sys 9.86
+checked NumericThroughTwentySixHead OK

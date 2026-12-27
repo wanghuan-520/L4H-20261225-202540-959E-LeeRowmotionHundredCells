@@ -1,0 +1,6 @@
+'AllDiagrams.NumericCompact25.no_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict NumericCompact25 OK
+checked NumericCompact25 OK
+'AllDiagrams.Compact.no_collision_through_twenty_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict NumericThroughTwentyFive OK
+checked NumericThroughTwentyFive OK

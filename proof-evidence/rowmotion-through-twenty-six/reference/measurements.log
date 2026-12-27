@@ -1,0 +1,18 @@
+area 26, all 2436, full bags 1224, narrow 1296, keys 1213, bucket sizes {1: 1130, 2: 83}
+nontranspose short-key pairs 11
+narrow row pair checks
+(105, 78, 0) (2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) (2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2) length lengths 44 15 singletons 10 2 fourths 0 0
+(117, 90, 0) (2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) (2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1) length lengths 41 29 singletons 8 4 fourths 0 0
+(126, 99, 0) (2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) (2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1) length lengths 36 29 singletons 6 4 fourths 0 0
+(132, 105, 0) (2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) (2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1) length lengths 37 29 singletons 6 4 fourths 0 0
+(135, 108, 0) (2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) (2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1) length lengths 19 29 singletons 2 4 fourths 0 0
+(300, 129, 144) (4, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1) (5, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) length lengths 26 36 singletons 1 7 fourths 0 0
+(871, 166, 356) (5, 4, 4, 3, 3, 2, 2, 1, 1, 1) (5, 5, 4, 3, 3, 2, 2, 1, 1) unresolved lengths 48 48 singletons 2 2 fourths 266 266
+(788, 160, 324) (5, 4, 4, 3, 3, 2, 2, 2, 1) (5, 4, 4, 4, 3, 2, 2, 1, 1) singletons lengths 34 34 singletons 1 2 fourths 230 230
+(651, 156, 286) (5, 4, 4, 4, 4, 1, 1, 1, 1, 1) (5, 5, 5, 5, 2, 1, 1, 1, 1) length lengths 144 128 singletons 7 7 fourths 161 161
+(967, 180, 409) (6, 6, 3, 2, 2, 2, 1, 1, 1, 1, 1) (6, 6, 3, 3, 2, 1, 1, 1, 1, 1, 1) length lengths 130 20 singletons 3 1 fourths 297 294
+(465, 174, 264) (9, 5, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) (10, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) length lengths 147 168 singletons 8 6 fourths 0 0
+stage counts {'length': 9, 'unresolved': 1, 'singletons': 1}
+remaining (5, 4, 4, 3, 3, 2, 2, 1, 1, 1) global histogram [(0, 1), (1, 26), (2, 166), (3, 356), (4, 266), (5, 56)] empty histogram [(0, 1), (1, 2), (2, 8), (3, 19), (4, 13), (5, 5)] orbit lengths [(24, 2), (34, 1), (48, 5), (119, 1), (215, 2)]
+remaining (5, 5, 4, 3, 3, 2, 2, 1, 1) global histogram [(0, 1), (1, 26), (2, 166), (3, 356), (4, 266), (5, 56)] empty histogram [(0, 1), (1, 2), (2, 10), (3, 16), (4, 13), (5, 6)] orbit lengths [(24, 2), (34, 1), (48, 5), (119, 1), (215, 2)]
+elapsed 94.452
