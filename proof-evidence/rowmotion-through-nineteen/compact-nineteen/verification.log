@@ -1,0 +1,44 @@
+checked FastKey OK
+cumulative profiling times:
+	attribute application 0.0252ms
+	declTypeLinter 25.9ms
+	elaboration 25ms
+	fix level params 0.251ms
+	instantiate metavars 0.0235ms
+	let-to-have transformation 0.0243ms
+	linting 31.7ms
+	parsing 2.41ms
+	process pre-definitions 0.232ms
+	share common exprs 0.123ms
+	tactic execution 10.5ms
+	tacticAnalysis 26.6ms
+	type checking 168ms
+	typeclass inference 21.8ms
+strict ProbeFastKeys19 OK
+'AllDiagrams.numericEmptyOrbit_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 466.13
+user 4.89
+sys 38.61
+strict FastOrbit OK
+real 383.63
+user 3.87
+sys 38.36
+checked FastOrbit OK
+'AllDiagrams.NumericCompact19.no_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 564.89
+user 55.83
+sys 75.52
+strict NumericCompact19 OK
+real 1244.09
+user 59.55
+sys 120.12
+checked NumericCompact19 OK
+'AllDiagrams.Compact.no_collision_through_nineteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 480.69
+user 4.70
+sys 38.17
+strict ThroughNineteen OK
+real 403.15
+user 3.81
+sys 37.89
+checked ThroughNineteen OK
