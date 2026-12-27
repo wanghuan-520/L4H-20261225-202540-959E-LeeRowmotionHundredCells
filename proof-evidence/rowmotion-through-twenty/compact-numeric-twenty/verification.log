@@ -1,0 +1,30 @@
+'AllDiagrams.exact_bucket_mixed_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict PairChecks OK
+checked PairChecks OK
+'AllDiagrams.numericMixedCheck_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 337.36
+user 5.17
+sys 46.58
+strict NumericPairChecks OK
+real 260.27
+user 4.32
+sys 43.48
+checked NumericPairChecks OK
+'AllDiagrams.NumericCompact20.no_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 806.53
+user 108.11
+sys 245.56
+strict NumericCompact20 OK
+real 151.19
+user 76.38
+sys 27.61
+checked NumericCompact20 OK
+'AllDiagrams.Compact.no_collision_through_twenty' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 74.08
+user 3.21
+sys 12.92
+strict NumericThroughTwenty OK
+real 57.93
+user 2.67
+sys 15.35
+checked NumericThroughTwenty OK
