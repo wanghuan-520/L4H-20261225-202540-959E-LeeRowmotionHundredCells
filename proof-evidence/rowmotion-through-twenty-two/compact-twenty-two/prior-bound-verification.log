@@ -1,0 +1,18 @@
+'AllDiagrams.NumericCompact21.no_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 279.66
+user 67.41
+sys 147.44
+strict NumericCompact21 OK
+real 378.28
+user 53.30
+sys 104.22
+checked NumericCompact21 OK
+'AllDiagrams.Compact.no_collision_through_twenty_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 18.97
+user 2.25
+sys 4.91
+strict NumericThroughTwentyOne OK
+real 11.15
+user 2.31
+sys 8.70
+checked NumericThroughTwentyOne OK
