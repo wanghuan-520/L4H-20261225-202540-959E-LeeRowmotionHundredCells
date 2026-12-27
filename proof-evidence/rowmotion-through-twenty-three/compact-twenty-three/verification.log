@@ -1,0 +1,27 @@
+'AllDiagrams.exact_bucket_four_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 8.81
+user 2.27
+sys 3.35
+strict FourthCount OK
+real 11.44
+user 2.27
+sys 8.71
+checked FourthCount OK
+'AllDiagrams.NumericCompact23.no_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 1382.51
+user 205.68
+sys 664.56
+strict NumericCompact23 OK
+real 596.12
+user 165.90
+sys 263.31
+checked NumericCompact23 OK
+'AllDiagrams.Compact.no_collision_through_twenty_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 8.27
+user 2.30
+sys 4.72
+strict NumericThroughTwentyThree OK
+real 10.87
+user 2.27
+sys 8.51
+checked NumericThroughTwentyThree OK
