@@ -1,0 +1,5 @@
+Uncompressed ideal enumeration agrees on all 14 small pairs.
+d, shifted 0 0 empty orbit coefficients and affine checks (((0, 0, 1), (0, 0, 8), (0, 12, 3), (4, 2, 0)), (33, 39, 31))
+d, shifted 0 1 empty orbit coefficients and affine checks (((0, 0, 1), (0, 0, 7), (0, 12, 5), (4, 2, -1)), (44, 49, 42))
+d, shifted 1 0 empty orbit coefficients and affine checks (((0, 0, 1), (0, 0, 6), (0, 12, -1), (4, 0, 2)), (20, 27, 19))
+d, shifted 1 1 empty orbit coefficients and affine checks (((0, 0, 1), (0, 0, 7), (0, 12, -3), (4, 0, 3)), (35, 40, 32))

@@ -1,0 +1,5 @@
+All 14 small pairs have different empty-orbit singleton counts.
+d, shifted 0 0 n ≥ 8 empty orbit coefficients in n ((0, 0, 1), (0, 0, 8), (0, 12, 3), (4, 2, 0)) distinct affine inequalities by segment (35, 38, 30)
+d, shifted 0 1 n ≥ 8 empty orbit coefficients in n ((0, 0, 1), (0, 0, 7), (0, 12, 5), (4, 2, -1)) distinct affine inequalities by segment (44, 40, 41)
+d, shifted 1 0 n ≥ 8 empty orbit coefficients in n ((0, 0, 1), (0, 0, 6), (0, 12, -1), (4, 0, 2)) distinct affine inequalities by segment (20, 27, 20)
+d, shifted 1 1 n ≥ 8 empty orbit coefficients in n ((0, 0, 1), (0, 0, 7), (0, 12, -3), (4, 0, 3)) distinct affine inequalities by segment (33, 40, 32)
