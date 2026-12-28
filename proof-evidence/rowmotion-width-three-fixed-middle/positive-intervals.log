@@ -1,0 +1,26 @@
+antichain_count Interval(lower=Affine(n=0, d=1, m=3, c=-1), upper=Affine(n=0, d=3, m=1, c=-1)) transitions 70 closed True pairs counted 42 inequalities 45
+ideal_count Interval(lower=Affine(n=0, d=1, m=3, c=-1), upper=Affine(n=0, d=3, m=1, c=-1)) transitions 70 closed True pairs counted 42 inequalities 51
+antichain_count Interval(lower=Affine(n=0, d=3, m=1, c=0), upper=Affine(n=0, d=3, m=1, c=0)) transitions 60 closed True pairs counted 35 inequalities 52
+ideal_count Interval(lower=Affine(n=0, d=3, m=1, c=0), upper=Affine(n=0, d=3, m=1, c=0)) transitions 60 closed True pairs counted 35 inequalities 50
+antichain_count Interval(lower=Affine(n=0, d=3, m=1, c=1), upper=Affine(n=0, d=3, m=1, c=1)) transitions 91 closed False pairs counted 58 inequalities 66
+ideal_count Interval(lower=Affine(n=0, d=3, m=1, c=1), upper=Affine(n=0, d=3, m=1, c=1)) transitions 90 closed False pairs counted 58 inequalities 70
+antichain_count Interval(lower=Affine(n=0, d=3, m=1, c=2), upper=Affine(n=0, d=3, m=1, c=2)) transitions 93 closed False pairs counted 58 inequalities 95
+ideal_count Interval(lower=Affine(n=0, d=3, m=1, c=2), upper=Affine(n=0, d=3, m=1, c=2)) transitions 92 closed False pairs counted 58 inequalities 95
+antichain_count Interval(lower=Affine(n=0, d=3, m=1, c=3), upper=Affine(n=0, d=5, m=1, c=-2)) transitions 94 closed False pairs counted 58 inequalities 74
+ideal_count Interval(lower=Affine(n=0, d=3, m=1, c=3), upper=Affine(n=0, d=5, m=1, c=-2)) transitions 93 closed False pairs counted 58 inequalities 84
+antichain_count Interval(lower=Affine(n=0, d=5, m=1, c=-1), upper=Affine(n=0, d=5, m=1, c=-1)) transitions 78 closed True pairs counted 47 inequalities 71
+ideal_count Interval(lower=Affine(n=0, d=5, m=1, c=-1), upper=Affine(n=0, d=5, m=1, c=-1)) transitions 78 closed True pairs counted 47 inequalities 73
+antichain_count Interval(lower=Affine(n=0, d=5, m=1, c=0), upper=Affine(n=0, d=5, m=1, c=0)) transitions 92 closed False pairs counted 58 inequalities 81
+ideal_count Interval(lower=Affine(n=0, d=5, m=1, c=0), upper=Affine(n=0, d=5, m=1, c=0)) transitions 91 closed False pairs counted 58 inequalities 89
+antichain_count Interval(lower=Affine(n=0, d=5, m=1, c=1), upper=Affine(n=0, d=5, m=1, c=1)) transitions 92 closed False pairs counted 58 inequalities 108
+ideal_count Interval(lower=Affine(n=0, d=5, m=1, c=1), upper=Affine(n=0, d=5, m=1, c=1)) transitions 91 closed False pairs counted 58 inequalities 117
+antichain_count Interval(lower=Affine(n=0, d=5, m=1, c=2), upper=Affine(n=0, d=7, m=1, c=-3)) transitions 93 closed False pairs counted 58 inequalities 90
+ideal_count Interval(lower=Affine(n=0, d=5, m=1, c=2), upper=Affine(n=0, d=7, m=1, c=-3)) transitions 92 closed False pairs counted 58 inequalities 103
+antichain_count Interval(lower=Affine(n=0, d=7, m=1, c=-2), upper=Affine(n=0, d=7, m=1, c=-2)) transitions 94 closed False pairs counted 58 inequalities 91
+ideal_count Interval(lower=Affine(n=0, d=7, m=1, c=-2), upper=Affine(n=0, d=7, m=1, c=-2)) transitions 93 closed False pairs counted 58 inequalities 96
+antichain_count Interval(lower=Affine(n=0, d=7, m=1, c=-1), upper=Affine(n=0, d=7, m=1, c=-1)) transitions 91 closed False pairs counted 58 inequalities 97
+ideal_count Interval(lower=Affine(n=0, d=7, m=1, c=-1), upper=Affine(n=0, d=7, m=1, c=-1)) transitions 90 closed False pairs counted 58 inequalities 109
+antichain_count Interval(lower=Affine(n=0, d=7, m=1, c=0), upper=Affine(n=0, d=7, m=1, c=0)) transitions 89 closed False pairs counted 58 inequalities 107
+ideal_count Interval(lower=Affine(n=0, d=7, m=1, c=0), upper=Affine(n=0, d=7, m=1, c=0)) transitions 88 closed False pairs counted 58 inequalities 119
+antichain_count Interval(lower=Affine(n=0, d=7, m=1, c=1), upper=None) transitions 90 closed False pairs counted 58 inequalities 100
+ideal_count Interval(lower=Affine(n=0, d=7, m=1, c=1), upper=None) transitions 89 closed False pairs counted 58 inequalities 113

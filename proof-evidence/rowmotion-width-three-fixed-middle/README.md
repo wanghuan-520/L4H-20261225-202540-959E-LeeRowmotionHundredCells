@@ -68,3 +68,5 @@ python3 check.py
 python3 nearest_neighbor.py
 python3 nearest_neighbor_ideal.py
 ```
+
+The [positive-branch extension](positive-complete.md) treats every admissible height at every positive Pell amplitude.
