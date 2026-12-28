@@ -1,0 +1,489 @@
+building Numeric39Chunk00
+real 32.39
+user 28.24
+sys 4.27
+strict Numeric39Chunk00 OK
+real 44.45
+user 27.43
+sys 16.30
+checked Numeric39Chunk00 OK
+building Numeric39Chunk01
+real 45.46
+user 31.13
+sys 5.80
+strict Numeric39Chunk01 OK
+real 48.09
+user 30.40
+sys 16.78
+checked Numeric39Chunk01 OK
+building Numeric39Chunk02
+real 29.62
+user 25.44
+sys 4.14
+strict Numeric39Chunk02 OK
+real 41.96
+user 25.38
+sys 16.33
+checked Numeric39Chunk02 OK
+building Numeric39Chunk03
+real 38.78
+user 34.09
+sys 4.66
+strict Numeric39Chunk03 OK
+real 50.75
+user 33.52
+sys 16.95
+checked Numeric39Chunk03 OK
+building Numeric39Chunk04
+real 36.39
+user 31.48
+sys 4.39
+strict Numeric39Chunk04 OK
+real 48.67
+user 31.43
+sys 17.02
+checked Numeric39Chunk04 OK
+building Numeric39Chunk05
+real 36.91
+user 31.96
+sys 4.58
+strict Numeric39Chunk05 OK
+real 48.49
+user 29.46
+sys 16.78
+checked Numeric39Chunk05 OK
+building Numeric39Chunk06
+real 32.20
+user 28.07
+sys 4.11
+strict Numeric39Chunk06 OK
+real 40.65
+user 24.89
+sys 15.62
+checked Numeric39Chunk06 OK
+building Numeric39Chunk07
+real 30.35
+user 26.54
+sys 3.95
+strict Numeric39Chunk07 OK
+real 48.27
+user 28.36
+sys 19.63
+checked Numeric39Chunk07 OK
+building Numeric39Chunk08
+real 31.60
+user 27.58
+sys 4.06
+strict Numeric39Chunk08 OK
+real 43.83
+user 27.22
+sys 16.40
+checked Numeric39Chunk08 OK
+building Numeric39Chunk09
+real 30.95
+user 26.80
+sys 4.11
+strict Numeric39Chunk09 OK
+real 43.00
+user 25.91
+sys 16.85
+checked Numeric39Chunk09 OK
+building Numeric39Chunk10
+real 31.19
+user 27.14
+sys 4.10
+strict Numeric39Chunk10 OK
+real 43.74
+user 26.82
+sys 16.68
+checked Numeric39Chunk10 OK
+building Numeric39Chunk11
+real 30.80
+user 26.63
+sys 4.18
+strict Numeric39Chunk11 OK
+real 42.73
+user 26.14
+sys 16.36
+checked Numeric39Chunk11 OK
+building Numeric39Chunk12
+real 29.36
+user 25.26
+sys 4.11
+strict Numeric39Chunk12 OK
+real 49.48
+user 32.23
+sys 16.78
+checked Numeric39Chunk12 OK
+building Numeric39Chunk13
+real 37.81
+user 32.06
+sys 5.49
+strict Numeric39Chunk13 OK
+real 45.66
+user 28.61
+sys 16.33
+checked Numeric39Chunk13 OK
+building Numeric39Chunk14
+real 35.24
+user 29.07
+sys 4.66
+strict Numeric39Chunk14 OK
+real 45.69
+user 28.52
+sys 16.38
+checked Numeric39Chunk14 OK
+building Numeric39Chunk15
+real 39.40
+user 33.27
+sys 5.21
+strict Numeric39Chunk15 OK
+real 53.03
+user 33.51
+sys 17.70
+checked Numeric39Chunk15 OK
+building Numeric39Chunk16
+real 34.48
+user 29.47
+sys 4.87
+strict Numeric39Chunk16 OK
+real 44.25
+user 27.90
+sys 16.13
+checked Numeric39Chunk16 OK
+building Numeric39Chunk17
+real 31.96
+user 27.85
+sys 4.13
+strict Numeric39Chunk17 OK
+real 40.96
+user 25.27
+sys 15.57
+checked Numeric39Chunk17 OK
+building Numeric39Chunk18
+real 37.96
+user 32.06
+sys 5.03
+strict Numeric39Chunk18 OK
+real 49.93
+user 30.92
+sys 17.39
+checked Numeric39Chunk18 OK
+building Numeric39Chunk19
+real 37.07
+user 31.50
+sys 4.79
+strict Numeric39Chunk19 OK
+real 50.50
+user 31.66
+sys 17.38
+checked Numeric39Chunk19 OK
+building Numeric39Chunk20
+real 32.52
+user 28.38
+sys 4.08
+strict Numeric39Chunk20 OK
+real 44.96
+user 28.46
+sys 16.30
+checked Numeric39Chunk20 OK
+building Numeric39Chunk21
+real 31.53
+user 27.27
+sys 4.21
+strict Numeric39Chunk21 OK
+real 44.02
+user 27.47
+sys 16.26
+checked Numeric39Chunk21 OK
+building Numeric39Chunk22
+real 36.57
+user 32.25
+sys 4.40
+strict Numeric39Chunk22 OK
+real 49.16
+user 32.34
+sys 16.56
+checked Numeric39Chunk22 OK
+building Numeric39Chunk23
+real 39.07
+user 34.37
+sys 4.63
+strict Numeric39Chunk23 OK
+real 50.04
+user 33.21
+sys 16.53
+checked Numeric39Chunk23 OK
+building Numeric39Chunk24
+real 32.51
+user 28.39
+sys 4.07
+strict Numeric39Chunk24 OK
+real 44.83
+user 28.32
+sys 16.27
+checked Numeric39Chunk24 OK
+building Numeric39Chunk25
+real 35.12
+user 30.72
+sys 4.39
+strict Numeric39Chunk25 OK
+real 47.27
+user 30.09
+sys 16.33
+checked Numeric39Chunk25 OK
+building Area39OrbitCounts
+real 7.34
+user 3.12
+sys 4.03
+strict Area39OrbitCounts OK
+real 23.26
+user 4.18
+sys 18.44
+checked Area39OrbitCounts OK
+building Area39Chunk26OrbitWitness
+real 10.64
+user 6.62
+sys 3.81
+strict Area39Chunk26OrbitWitness OK
+real 25.09
+user 7.56
+sys 16.71
+checked Area39Chunk26OrbitWitness OK
+building Numeric39Chunk26
+real 37.47
+user 31.51
+sys 4.97
+strict Numeric39Chunk26 OK
+real 49.57
+user 30.72
+sys 17.23
+checked Numeric39Chunk26 OK
+building Numeric39Chunk27
+real 64.44
+user 28.30
+sys 8.14
+strict Numeric39Chunk27 OK
+real 45.20
+user 27.05
+sys 17.13
+checked Numeric39Chunk27 OK
+building Numeric39Chunk28
+real 30.91
+user 26.64
+sys 4.27
+strict Numeric39Chunk28 OK
+real 43.22
+user 26.41
+sys 16.62
+checked Numeric39Chunk28 OK
+building Numeric39Chunk29
+real 31.39
+user 27.18
+sys 4.23
+strict Numeric39Chunk29 OK
+real 43.66
+user 26.85
+sys 16.62
+checked Numeric39Chunk29 OK
+building Numeric39Chunk30
+real 38.16
+user 30.40
+sys 5.20
+strict Numeric39Chunk30 OK
+real 48.63
+user 29.18
+sys 17.56
+checked Numeric39Chunk30 OK
+building Numeric39Chunk31
+real 34.39
+user 29.28
+sys 4.38
+strict Numeric39Chunk31 OK
+real 48.55
+user 29.21
+sys 17.88
+checked Numeric39Chunk31 OK
+building Numeric39Chunk32
+real 35.45
+user 29.77
+sys 4.69
+strict Numeric39Chunk32 OK
+real 48.59
+user 29.46
+sys 17.67
+checked Numeric39Chunk32 OK
+building Numeric39Chunk33
+real 34.77
+user 29.51
+sys 4.60
+strict Numeric39Chunk33 OK
+real 49.75
+user 30.38
+sys 18.14
+checked Numeric39Chunk33 OK
+building Numeric39Chunk34
+real 35.52
+user 30.26
+sys 4.73
+strict Numeric39Chunk34 OK
+real 52.03
+user 32.15
+sys 18.13
+checked Numeric39Chunk34 OK
+building Numeric39Chunk35
+real 36.65
+user 30.84
+sys 5.02
+strict Numeric39Chunk35 OK
+real 51.52
+user 30.58
+sys 18.27
+checked Numeric39Chunk35 OK
+building Numeric39Chunk36
+real 40.73
+user 34.38
+sys 5.33
+strict Numeric39Chunk36 OK
+real 51.92
+user 32.92
+sys 17.51
+checked Numeric39Chunk36 OK
+building Numeric39Chunk37
+real 36.43
+user 30.71
+sys 4.85
+strict Numeric39Chunk37 OK
+real 51.98
+user 31.68
+sys 18.87
+checked Numeric39Chunk37 OK
+building Numeric39Chunk38
+real 33.75
+user 28.70
+sys 5.04
+strict Numeric39Chunk38 OK
+real 46.72
+user 29.13
+sys 17.31
+checked Numeric39Chunk38 OK
+building Numeric39Chunk39
+real 35.42
+user 31.02
+sys 4.42
+strict Numeric39Chunk39 OK
+real 49.44
+user 31.65
+sys 17.11
+checked Numeric39Chunk39 OK
+building Numeric39Chunk40
+real 26.98
+user 21.63
+sys 4.37
+strict Numeric39Chunk40 OK
+real 43.53
+user 21.43
+sys 18.45
+checked Numeric39Chunk40 OK
+building Coverage39Table
+real 7.38
+user 2.94
+sys 3.80
+strict Coverage39Table OK
+real 22.92
+user 3.93
+sys 17.05
+checked Coverage39Table OK
+building Coverage39DomainCount
+real 39.44
+user 31.67
+sys 6.38
+strict Coverage39DomainCount OK
+real 83.01
+user 33.74
+sys 24.68
+checked Coverage39DomainCount OK
+building Coverage39CountGroup00
+real 15.18
+user 7.00
+sys 4.36
+strict Coverage39CountGroup00 OK
+real 28.02
+user 7.55
+sys 17.44
+checked Coverage39CountGroup00 OK
+building Coverage39CountGroup01
+real 10.49
+user 6.44
+sys 3.72
+strict Coverage39CountGroup01 OK
+real 25.34
+user 7.48
+sys 17.03
+checked Coverage39CountGroup01 OK
+building Coverage39CountGroup02
+real 10.53
+user 6.15
+sys 4.13
+strict Coverage39CountGroup02 OK
+real 24.75
+user 7.42
+sys 16.76
+checked Coverage39CountGroup02 OK
+building Coverage39CountGroup03
+real 10.27
+user 6.35
+sys 3.69
+strict Coverage39CountGroup03 OK
+real 25.77
+user 7.66
+sys 17.36
+checked Coverage39CountGroup03 OK
+building Coverage39CountGroup04
+real 10.14
+user 6.12
+sys 3.75
+strict Coverage39CountGroup04 OK
+real 25.85
+user 7.48
+sys 17.49
+checked Coverage39CountGroup04 OK
+building Coverage39CountGroup05
+real 10.33
+user 6.14
+sys 3.92
+strict Coverage39CountGroup05 OK
+real 25.40
+user 7.41
+sys 17.38
+checked Coverage39CountGroup05 OK
+building Coverage39CountGroup06
+real 9.31
+user 5.25
+sys 3.80
+strict Coverage39CountGroup06 OK
+real 24.51
+user 6.65
+sys 17.21
+checked Coverage39CountGroup06 OK
+building NumericCompact39CountCoverage
+'AllDiagrams.NumericCompact39.no_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDiagrams.NumericCompact39.no_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 25.31
+user 18.68
+sys 5.84
+strict NumericCompact39CountCoverage OK
+real 79.39
+user 20.66
+sys 22.91
+checked NumericCompact39CountCoverage OK
+building NumericThroughThirtyNineCount
+'AllDiagrams.Compact.no_collision_through_thirty_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 14.58
+user 3.05
+sys 4.44
+strict NumericThroughThirtyNineCount OK
+real 23.05
+user 4.39
+sys 18.05
+checked NumericThroughThirtyNineCount OK
