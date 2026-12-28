@@ -1,0 +1,12 @@
+nontranspose full-bag collisions 0
+area 33, all 10143, full bags 5084, narrow 5367, keys 5078, bucket sizes {1: 4789, 2: 289}
+nontranspose short-key pairs 6
+narrow row pair checks
+(209, 175, 0) (2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) (8, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) length lengths 47 105 singletons 6 16 empty pairs 40 88 fourths 0 0
+(575, 213, 328) (3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1) (6, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) length lengths 120 25 singletons 7 4 empty pairs 41 4 fourths 0 0
+(552, 231, 287) (3, 3, 3, 3, 3, 3, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) (9, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) length lengths 58 218 singletons 7 10 empty pairs 16 95 fourths 0 0
+(1776, 261, 685) (5, 5, 4, 3, 3, 3, 2, 2, 2, 2, 2) (5, 5, 5, 5, 4, 3, 2, 2, 1, 1) length lengths 53 84 singletons 3 2 empty pairs 5 16 fourths 630 630
+(2535, 306, 945) (8, 8, 3, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1) (8, 8, 3, 3, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1) length lengths 225 163 singletons 7 1 empty pairs 21 20 fourths 980 970
+(949, 285, 630) (11, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) (12, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1) length lengths 32 145 singletons 1 7 empty pairs 8 34 fourths 0 0
+stage counts {'length': 6}
+elapsed 899.877
