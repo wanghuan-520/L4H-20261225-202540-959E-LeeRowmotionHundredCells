@@ -1,0 +1,9 @@
+minimum u 9971 region bounds: 2u+26 <= 50s <= 4u+27
+shape 0 parities (0, 0) count coefficients (0, 3, -10) processed 2391 distinct inequalities 729
+shape 1 parities (0, 0) count coefficients (0, 3, -6) processed 2391 distinct inequalities 729
+shape 0 parities (0, 1) count coefficients (0, 3, -10) processed 2391 distinct inequalities 729
+shape 1 parities (0, 1) count coefficients (0, 3, -6) processed 2391 distinct inequalities 729
+shape 0 parities (1, 0) count coefficients (0, 3, -10) processed 2391 distinct inequalities 729
+shape 1 parities (1, 0) count coefficients (0, 3, -6) processed 2391 distinct inequalities 729
+shape 0 parities (1, 1) count coefficients (0, 3, -10) processed 2391 distinct inequalities 729
+shape 1 parities (1, 1) count coefficients (0, 3, -6) processed 2391 distinct inequalities 729

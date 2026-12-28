@@ -1,0 +1,11 @@
+Positive integral-height seeds in the inverse reduction interval 9360 [(13, 1), (125, 15), (3115, 375), (6637, 799)]
+area 10 third shifted height is zero empty coefficients (1, 10, 14, 0) (1, 4, 8, 0)
+seed area 143 empty coefficients (1, 3, 24, 207) (1, 8, 50, 426)
+seed area 3607 empty coefficients (1, 3, 24, 5662) (1, 3, 24, 5662)
+seed area 3607 period 5690 singleton counts 20 24
+seed area 7687 empty coefficients (1, 3, 24, 12087) (1, 3, 24, 12087)
+seed area 7687 period 12115 singleton counts 59 63
+first transformed area 191903 Z 19943 u 9971 period 302210 singleton counts 1820 1824
+first transformed area 2248090 Z 233625 u 116812 period 3540200 singleton counts 21476 21480
+first transformed area 56112218 Z 5831265 u 2915632 period 88362985 singleton counts 536387 536391
+first transformed area 119556194 Z 12424457 u 6212228 period 188271680 singleton counts 1142876 1142880
