@@ -1,0 +1,11 @@
+area 36, all 17977, narrow 9482, keys 9000, bucket sizes {1: 8518, 2: 482}
+nontranspose short-key pairs 5 complete orbit bags 10 nontranspose complete-bag collisions 0
+self-transpose 33 distinct bags 9005
+(580, 243, 300) (3, 3, 3, 3, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) (7, 4, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) empty lengths 27 134 singletons 2 11 pairs 8 50
+(4425, 344, 1223) (7, 6, 4, 3, 3, 3, 3, 3, 1, 1, 1, 1) (9, 5, 4, 3, 3, 3, 3, 3, 2, 1) empty lengths 168 31 singletons 4 3 pairs 18 3
+(5027, 350, 1296) (8, 5, 5, 5, 4, 3, 2, 1, 1, 1, 1) (9, 5, 4, 4, 4, 3, 3, 2, 1, 1) empty lengths 601 691 singletons 6 13 pairs 45 66
+(1156, 327, 792) (10, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) (11, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1) empty lengths 652 114 singletons 29 5 pairs 173 26
+(983, 334, 612) (10, 9, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) (14, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) empty lengths 292 744 singletons 22 27 pairs 67 253
+elapsed 3.633
+area 36: 17977 legal partitions, all unique, no omissions. 33 self-transposes agree with independent distinct odd-part count. Every transpose has its own matching key. All 5 nontranspose pairs and exactly their 10 members were checked against complete bags.
+narrow 9482, buckets 9000, size distribution [(1, 8518), (2, 482)]
