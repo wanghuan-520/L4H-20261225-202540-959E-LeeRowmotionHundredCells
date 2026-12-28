@@ -1,0 +1,25 @@
+area 40, all 37338, narrow 19642, keys 18677, bucket sizes {1: 17715, 2: 960, 3: 1, 4: 1}
+nontranspose short-key pairs 19 complete orbit bags 33 nontranspose complete-bag collisions 0
+self-transpose 46 distinct bags 18692
+(289, 248, 0) (2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1) (9, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) empty lengths 43 289 singletons 4 40 pairs 38 248
+(727, 301, 385) (3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) (9, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) empty lengths 151 60 singletons 10 3 pairs 58 24
+(1092, 344, 707) (3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1) (3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1) empty lengths 240 240 singletons 8 7 pairs 75 77
+(5778, 404, 1490) (6, 5, 5, 4, 4, 4, 3, 3, 2, 2, 1, 1) (6, 6, 5, 5, 4, 4, 3, 3, 2, 1, 1) empty lengths 147 147 singletons 3 3 pairs 17 20
+(5829, 408, 1509) (6, 5, 5, 5, 4, 3, 3, 3, 2, 2, 1, 1) (6, 6, 5, 5, 4, 4, 3, 2, 2, 2, 1) empty lengths 210 84 singletons 4 1 pairs 20 9
+(5808, 408, 1507) (6, 5, 5, 5, 4, 4, 3, 2, 2, 2, 1, 1) (6, 6, 5, 5, 4, 3, 3, 3, 2, 2, 1) empty lengths 345 468 singletons 4 5 pairs 28 28
+(5670, 404, 1484) (6, 5, 5, 5, 4, 4, 3, 3, 2, 1, 1, 1) (6, 6, 5, 4, 4, 4, 3, 3, 2, 2, 1) empty lengths 105 84 singletons 2 4 pairs 12 8
+(6438, 416, 1599) (6, 6, 5, 4, 4, 3, 3, 3, 2, 2, 1, 1) (6, 6, 5, 5, 4, 4, 3, 2, 2, 1, 1, 1) empty lengths 60 60 singletons 2 2 pairs 6 9
+(6381, 416, 1595) (6, 6, 5, 4, 4, 4, 3, 2, 2, 2, 1, 1) (6, 6, 5, 5, 4, 3, 3, 3, 2, 1, 1, 1) empty lengths 696 60 singletons 12 2 pairs 60 7
+(7518, 448, 1850) (8, 6, 6, 3, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1) (8, 6, 6, 6, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1) empty lengths 169 871 singletons 6 6 pairs 26 60
+(7413, 463, 1920) (9, 6, 6, 3, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) (9, 7, 4, 3, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) empty lengths 1296 67 singletons 7 1 pairs 54 2
+(9187, 447, 1914) (10, 7, 5, 3, 3, 3, 3, 3, 2, 1) (10, 7, 6, 3, 3, 3, 3, 3, 1, 1) empty lengths 549 580 singletons 4 3 pairs 27 31
+(9187, 447, 1914) (10, 7, 5, 3, 3, 3, 3, 3, 2, 1) (10, 8, 8, 3, 3, 3, 2, 1, 1, 1) empty lengths 549 580 singletons 4 3 pairs 27 31
+(9187, 447, 1914) (10, 7, 6, 3, 3, 3, 3, 3, 1, 1) (10, 9, 8, 3, 3, 2, 2, 1, 1, 1) empty lengths 580 549 singletons 3 4 pairs 31 27
+(9187, 447, 1914) (10, 8, 8, 3, 3, 3, 2, 1, 1, 1) (10, 9, 8, 3, 3, 2, 2, 1, 1, 1) empty lengths 580 549 singletons 3 4 pairs 31 27
+(7310, 459, 1948) (10, 9, 3, 3, 3, 3, 3, 2, 1, 1, 1, 1) (10, 9, 7, 2, 2, 2, 2, 2, 1, 1, 1, 1) empty lengths 289 58 singletons 2 2 pairs 27 10
+(5265, 460, 1747) (10, 10, 3, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) (10, 10, 3, 3, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) empty lengths 266 402 singletons 3 2 pairs 16 27
+(6537, 452, 1877) (11, 10, 7, 4, 1, 1, 1, 1, 1, 1, 1, 1) (12, 4, 4, 3, 3, 3, 3, 3, 2, 1, 1, 1) empty lengths 370 1417 singletons 3 3 pairs 32 87
+(6537, 452, 1877) (11, 10, 7, 4, 1, 1, 1, 1, 1, 1, 1, 1) (12, 9, 8, 3, 1, 1, 1, 1, 1, 1, 1, 1) empty lengths 370 1417 singletons 3 3 pairs 32 87
+elapsed 16.202
+area 40: 37338 legal partitions, all unique, no omissions. 46 self-transposes agree with independent distinct odd-part count. Every transpose has its own matching key. All 19 nontranspose pairs and exactly their 33 members were checked against complete bags.
+narrow 19642, buckets 18677, size distribution [(1, 17715), (2, 960), (3, 1), (4, 1)]

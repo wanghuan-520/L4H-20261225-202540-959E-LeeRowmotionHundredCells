@@ -1,0 +1,2 @@
+area 40: 37338 legal partitions, all unique, no omissions. 46 self-transposes agree with independent distinct odd-part count. Every transpose has its own matching key. All 19 nontranspose pairs and exactly their 33 members were checked against complete bags.
+narrow 19642, buckets 18677, size distribution [(1, 17715), (2, 960), (3, 1), (4, 1)]
